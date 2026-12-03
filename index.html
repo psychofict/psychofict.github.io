@@ -1,0 +1,1440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Ebenezer Tarubinga | AI/ML Research Engineer</title>
+  <meta name="author" content="Ebenezer Tarubinga" />
+  <meta name="description" content="Ebenezer Tarubinga, AI/ML research engineer in Seoul. Five first-author papers, three peer-reviewed (IJCNN 2025, Neural Networks, IAAI-27). Peer reviewer for CVPR and Neural Networks." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Ebenezer Tarubinga | AI/ML Research Engineer" />
+  <meta property="og:description" content="Five first-author papers, three peer-reviewed: image models that learn from a few labels, and fault detection in a deployed water-meter system. Peer reviewer for CVPR and Neural Networks." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Ebenezer Tarubinga" />
+  <meta property="og:url" content="https://psychofict.github.io/" />
+  <meta property="og:image" content="https://psychofict.github.io/pictures/ebstar.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="canonical" href="https://psychofict.github.io/" />
+  <link rel="alternate" hreflang="en" href="https://psychofict.github.io/" />
+  <link rel="alternate" hreflang="x-default" href="https://psychofict.github.io/" />
+  <link rel="alternate" type="application/rss+xml" title="Ebenezer Tarubinga: papers" href="https://psychofict.github.io/feed.xml" />
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="stylesheet.css" />
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YFYF6ZWHZZ"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-YFYF6ZWHZZ');
+  </script>
+
+  <!-- Structured data: one block per entity. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://ebstar.co/#person",
+    "name": "Ebenezer Tarubinga",
+    "alternateName": "Ebstar",
+    "givenName": "Ebenezer",
+    "familyName": "Tarubinga",
+    "jobTitle": "AI/ML Research Engineer",
+    "description": "Research engineer who works on both experiments and deployed software. Studies how image models learn from a few labels, and why fault detectors miss problems that last. Five first-author papers, three peer-reviewed; peer reviewer for CVPR and Neural Networks. Builds language-model applications, search tools and camera-based detection, and turns research ideas into working code.",
+    "url": "https://ebstar.co",
+    "mainEntityOfPage": "https://psychofict.github.io/",
+    "image": "https://psychofict.github.io/pictures/ebstar.png",
+    "homeLocation": {
+      "@type": "Place",
+      "name": "Seoul, Korea"
+    },
+    "alumniOf": {
+      "@id": "https://psychofict.github.io/#korea-university"
+    },
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "credentialCategory": "degree",
+      "educationalLevel": "Master of Science",
+      "name": "MSc in Artificial Intelligence",
+      "recognizedBy": {
+        "@id": "https://psychofict.github.io/#korea-university"
+      }
+    },
+    "knowsAbout": [
+      "Semi-supervised semantic segmentation",
+      "Time-series anomaly detection",
+      "Pseudo-label reliability",
+      "Uncertainty calibration",
+      "Contrastive learning",
+      "Dense prediction",
+      "Foundation models (DINOv2, ViT)",
+      "Hybrid RAG",
+      "Knowledge-graph retrieval",
+      "Tool-using agents",
+      "Multi-provider model routing",
+      "Edge vision"
+    ],
+    "award": [
+      "Global Korea Scholarship (sole Zimbabwean awardee)",
+      "BK21 Research Fellowship"
+    ],
+    "identifier": {
+      "@type": "PropertyValue",
+      "propertyID": "ORCID",
+      "value": "https://orcid.org/0009-0004-7340-1873",
+      "url": "https://orcid.org/0009-0004-7340-1873"
+    },
+    "sameAs": [
+      "https://www.wikidata.org/wiki/Q108761295",
+      "https://www.linkedin.com/in/ebstar",
+      "https://scholar.google.com/citations?user=W818y-gAAAAJ",
+      "https://orcid.org/0009-0004-7340-1873",
+      "https://github.com/psychofict",
+      "https://huggingface.co/psychofict",
+      "https://www.crunchbase.com/person/ebenezer-tarubinga",
+      "https://ebstar.co"
+    ]
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://psychofict.github.io/#website",
+    "name": "Ebenezer Tarubinga",
+    "url": "https://psychofict.github.io/",
+    "description": "Ebenezer Tarubinga, AI/ML research engineer in Seoul. Five first-author papers, three peer-reviewed (IJCNN 2025, Neural Networks, IAAI-27). Peer reviewer for CVPR and Neural Networks.",
+    "inLanguage": "en",
+    "author": {
+      "@id": "https://ebstar.co/#person"
+    },
+    "publisher": {
+      "@id": "https://ebstar.co/#person"
+    },
+    "copyrightHolder": {
+      "@id": "https://ebstar.co/#person"
+    },
+    "copyrightYear": 2026,
+    "dateModified": "2026-12-03"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": [
+      "EducationalOrganization",
+      "CollegeOrUniversity"
+    ],
+    "@id": "https://psychofict.github.io/#korea-university",
+    "name": "Korea University",
+    "url": "https://www.korea.ac.kr",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Seoul",
+      "addressCountry": "KR"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://psychofict.github.io/#paper-iaai27",
+    "headline": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+    "name": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
+    "description": "How a fault that lasts can become part of a meter's own history, so an anomaly detector stops seeing it; lessons from a system that ranks a water utility's meters each night for inspection.",
+    "author": [
+      {
+        "@id": "https://ebstar.co/#person"
+      }
+    ],
+    "inLanguage": "en",
+    "keywords": "Time-series anomaly detection, Deployed AI",
+    "creativeWorkStatus": "Accepted at IAAI-27 (with AAAI-27)"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://psychofict.github.io/#paper-cw-bass-v2",
+    "headline": "CW-BASS v2: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers",
+    "name": "CW-BASS v2: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers",
+    "description": "Decides which of a large pretrained teacher model's guessed labels are safe to learn from, using a small held-out set; tested across six DINOv2 teacher settings.",
+    "author": [
+      {
+        "@id": "https://ebstar.co/#person"
+      }
+    ],
+    "datePublished": "2026-08-13",
+    "url": "https://arxiv.org/abs/2608.12773",
+    "sameAs": [
+      "https://arxiv.org/abs/2608.12773",
+      "https://psychofict.github.io/CW-BASS-v2/",
+      "https://github.com/psychofict/CW-BASS-v2"
+    ],
+    "inLanguage": "en",
+    "keywords": "Semi-supervised learning, Semantic segmentation",
+    "creativeWorkStatus": "Preprint"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://psychofict.github.io/#paper-pixcon",
+    "headline": "PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation",
+    "name": "PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation",
+    "description": "A clean-positive pixel-contrastive branch with 256 entries per class and τ=0.1. The contrastive head is training-only and adds no inference-time parameters.",
+    "author": [
+      {
+        "@id": "https://ebstar.co/#person"
+      }
+    ],
+    "datePublished": "2026-07-03",
+    "url": "https://arxiv.org/abs/2607.03068",
+    "sameAs": [
+      "https://arxiv.org/abs/2607.03068",
+      "https://psychofict.github.io/PixCon/",
+      "https://github.com/psychofict/PixCon"
+    ],
+    "inLanguage": "en",
+    "keywords": "Semi-supervised learning, Semantic segmentation",
+    "creativeWorkStatus": "Under review"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://psychofict.github.io/#paper-farcluss",
+    "headline": "FARCLUSS: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation",
+    "name": "FARCLUSS: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation",
+    "description": "Top-K fuzzy labels, entropy-based uncertainty weighting, adaptive class rebalancing and a 128-D prototype-contrastive head, with ResNet-101 at 1/8 labeled data.",
+    "author": [
+      {
+        "@id": "https://ebstar.co/#person"
+      },
+      {
+        "@type": "Person",
+        "name": "Jenifer Kalafatovich",
+        "url": "https://scholar.google.com/citations?user=uH_-hRUAAAAJ&hl=en"
+      },
+      {
+        "@type": "Person",
+        "name": "Seong-Whan Lee",
+        "url": "https://pure.korea.ac.kr/en/persons/seong-whan-lee"
+      }
+    ],
+    "datePublished": "2025-06-11",
+    "url": "https://doi.org/10.1016/j.neunet.2026.109494",
+    "sameAs": [
+      "https://doi.org/10.1016/j.neunet.2026.109494",
+      "https://arxiv.org/abs/2506.11142",
+      "https://psychofict.github.io/FARCLUSS/",
+      "https://github.com/psychofict/FARCLUSS"
+    ],
+    "inLanguage": "en",
+    "keywords": "Semi-supervised learning, Semantic segmentation",
+    "creativeWorkStatus": "Published in Neural Networks",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Elsevier"
+    },
+    "isPartOf": {
+      "@type": "PublicationVolume",
+      "volumeNumber": "205",
+      "isPartOf": {
+        "@type": "Periodical",
+        "name": "Neural Networks"
+      }
+    },
+    "identifier": "https://doi.org/10.1016/j.neunet.2026.109494"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "@id": "https://psychofict.github.io/#paper-cw-bass",
+    "headline": "CW-BASS: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation",
+    "name": "CW-BASS: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation",
+    "description": "A confidence-weighted pseudo-label loss, adaptive thresholding and Sobel boundary supervision, targeting confirmation bias, noisy pseudo-labels and limited-label learning.",
+    "author": [
+      {
+        "@id": "https://ebstar.co/#person"
+      },
+      {
+        "@type": "Person",
+        "name": "Jenifer Kalafatovich",
+        "url": "https://scholar.google.com/citations?user=uH_-hRUAAAAJ&hl=en"
+      },
+      {
+        "@type": "Person",
+        "name": "Seong-Whan Lee",
+        "url": "https://pure.korea.ac.kr/en/persons/seong-whan-lee"
+      }
+    ],
+    "datePublished": "2025-02-21",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11227871/",
+    "sameAs": [
+      "https://doi.org/10.1109/IJCNN64981.2025.11227871",
+      "https://ieeexplore.ieee.org/abstract/document/11227871/",
+      "https://arxiv.org/abs/2502.15152",
+      "https://psychofict.github.io/CW-BASS/",
+      "https://github.com/psychofict/CW-BASS"
+    ],
+    "inLanguage": "en",
+    "keywords": "Semi-supervised learning, Semantic segmentation",
+    "creativeWorkStatus": "Published at IEEE IJCNN 2025",
+    "publisher": {
+      "@type": "Organization",
+      "name": "IEEE"
+    },
+    "identifier": "https://doi.org/10.1109/IJCNN64981.2025.11227871"
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://psychofict.github.io/#faq",
+    "inLanguage": "en",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What does Ebenezer Tarubinga do?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Ebenezer Tarubinga, also known as Ebstar, is an AI/ML engineer at Gractor in Seoul. He builds language-model applications, tools that search data and answer with sources, and object-detection systems for camera hardware. He also researches how image models learn from a few labels and how to detect unusual readings over time."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is his current role?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "AI/ML Engineer at Gractor in Seoul, Korea, since September 2025. He built search over utility-operations records, a read-only assistant for water-grid operations, automatic fallback across language-model providers and YOLOv5/OpenVINO detection on municipal cameras, hardened a road digital twin, and led the study behind his IAAI-27 paper."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What does his research cover?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Four papers study image segmentation: labelling every region of an image while using few labelled examples. They are CW-BASS, FARCLUSS, CW-BASS v2 and PixCon. Another studies why a detector can miss lasting faults in meter readings. Three papers are peer-reviewed; CW-BASS v2 and PixCon are preprints, with PixCon under review."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is his IAAI-27 paper about?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "“Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment” is accepted at IAAI-27, held with AAAI-27. It comes from a system that ranks meters nightly for inspection. A detector compares new readings with past readings; a lasting fault, such as a slow leak, can enter that history and stop looking unusual."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does he review for conferences and journals?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. He is a peer reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is CW-BASS v2?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A first-author preprint (arXiv:2608.12773, 2026). It decides which of a large pretrained teacher model’s guessed labels are safe to learn from, using a small held-out set to set the bar, and was tested across six DINOv2 teacher settings. With 1/8 of the Pascal VOC labels it reaches 86.19 ± 1.82 mIoU over three seeds."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What is PixCon?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A first-author preprint (arXiv:2607.03068, 2026), under review. During training it learns only from pixels it can trust, and it adds nothing at prediction time. With 1/8 of the Pascal VOC labels it reaches 87.90 mIoU (3-seed mean), against 87.01 for the matched reproduction."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What has he released as open source?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "hwpkit: reads and edits Korean HWP/HWPX documents in pure Python, published on PyPI. codexwatch: tracks Codex usage and token spend on your own machine. claudehop and codexhop: small Python tools for switching Claude Code and OpenAI Codex accounts across terminals. Also tzohar-engine, a framework for personal and academic websites, and the code for the four segmentation papers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What did he study and research at Korea University?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "An MSc in Artificial Intelligence, 2023–2026, GPA 3.78/4.0, advised by Prof. Seong-Whan Lee (IEEE Fellow). He was a Research Engineer in the Pattern Recognition & Machine Learning Lab from August 2023 to August 2025, holds the Global Korea Scholarship (sole Zimbabwean awardee) and a BK21 Research Fellowship, and is a co-inventor on a Korean patent application for real-time object detection."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Is he open to new work?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Open to ML and research-engineer roles, and to research collaborations."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <!-- Resolve the stored theme before paint. Nothing is set when the visitor has
+       no preference, so the CSS falls through to prefers-color-scheme. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('theme');
+        if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+
+<body>
+  <div class="page-glow" aria-hidden="true"></div>
+
+  <!-- Glyph sprite. Every system row carries a line drawing of what the system
+       actually does, in one stroke weight, so the index scans as a set rather
+       than as a wall of paragraphs. Stock photography would say nothing. -->
+  <svg class="sprite" aria-hidden="true" focusable="false"><defs>
+    <g id="g-retrieval"><rect x="2" y="3" width="11" height="13" rx="2"/><path d="M5 7h5M5 10h5M5 13h3"/><circle cx="16.5" cy="15.5" r="4.5"/><path d="M19.9 18.9 22.5 21.5"/></g>
+    <g id="g-agent"><circle cx="12" cy="4.5" r="2.5"/><path d="M12 7v3.5"/><path d="M4 11.5h16"/><path d="M6 11.5v3M12 11.5v3M18 11.5v3"/><rect x="3.5" y="14.5" width="5" height="4.5" rx="1.2"/><rect x="9.5" y="14.5" width="5" height="4.5" rx="1.2"/><rect x="15.5" y="14.5" width="5" height="4.5" rx="1.2"/></g>
+    <g id="g-twin"><path d="M3 7.5 12 3l9 4.5-9 4.5z"/><path d="M3 13.2 12 17.7l9-4.5"/><path d="M3 7.5v5.7M21 7.5v5.7"/></g>
+    <g id="g-camera"><rect x="2.5" y="4.5" width="11.5" height="7" rx="2"/><path d="M14 7 20.5 4.5v9L14 11z"/><path d="M8.5 11.5v8.5"/><path d="M5.5 20.5h6"/></g>
+    <g id="g-key"><circle cx="5.5" cy="12" r="3"/><path d="M8.5 12h6"/><path d="M12 12v3"/><rect x="15" y="4.5" width="6.5" height="15" rx="1.5"/><circle cx="18" cy="12" r="1"/></g>
+    <g id="g-db"><ellipse cx="5" cy="4.8" rx="3" ry="1.5"/><path d="M2 4.8v3.6c0 .8 1.3 1.5 3 1.5s3-.7 3-1.5V4.8"/><path d="M8 8.4h3a3 3 0 0 1 3 3v2.1"/><rect x="9.5" y="14" width="11" height="6.5" rx="1.5"/><path d="M9.5 17.2h11"/></g>
+    <g id="g-failover"><rect x="2" y="3" width="8.5" height="6" rx="1.5"/><rect x="13.5" y="14.5" width="8.5" height="6" rx="1.5"/><path d="M10.5 6h4.5"/><path d="M17 4 20.5 7.5M20.5 4 17 7.5"/><path d="M6.2 9v5.5a3 3 0 0 0 3 3h4.3" stroke-dasharray="2.6 2.6"/></g>
+    <g id="g-shield"><path d="M12 2.5 4.5 5.6v5.7c0 4.8 3.2 8.2 7.5 9.7 4.3-1.5 7.5-4.9 7.5-9.7V5.6z"/><path d="M12 7.2 10 11.8h3.2L11.6 16.6"/></g>
+    <g id="g-graph"><circle cx="5.5" cy="6" r="2.5"/><circle cx="18.5" cy="8" r="2.5"/><circle cx="9.5" cy="18" r="2.5"/><path d="M8 6.4l8 1.2M6.6 8.3 8.7 15.6M17 10.2l-5.6 5.9"/></g>
+    <g id="g-labels"><rect x="2.5" y="2.5" width="19" height="19" rx="2"/><path d="M2.5 9h19M2.5 15h19M9 2.5v19M15 2.5v19"/><rect x="2.5" y="2.5" width="6.5" height="6.5" fill="currentColor" stroke="none" opacity=".26"/><rect x="15" y="9" width="6.5" height="6" fill="currentColor" stroke="none" opacity=".26"/></g>
+    <g id="g-depth"><path d="M2.5 20.5c2.2-6.6 5.6-9.9 9.5-9.9s7.3 3.3 9.5 9.9"/><path d="M6.4 20.5c1.5-3.8 3.4-5.7 5.6-5.7s4.1 1.9 5.6 5.7"/><path d="M10.1 20.5c.7-1.6 1.3-2.4 1.9-2.4s1.2.8 1.9 2.4"/><path d="M12 3v4"/></g>
+    <g id="g-context"><rect x="2.5" y="8" width="19" height="8" rx="2"/><path d="M6.2 8v8M17.8 8v8" stroke-dasharray="2 2"/><rect x="8.6" y="8" width="6.8" height="8" fill="currentColor" stroke="none" opacity=".24"/></g>
+    <g id="g-leaf"><path d="M20.5 3.5c0 8.3-5.2 13.5-13.5 13.5 0-8.3 5.2-13.5 13.5-13.5z"/><path d="M7 17c3.1-4.2 6.2-6.8 10.3-8.3"/><path d="M3.5 20.5 7 17"/></g>
+    <g id="g-book"><path d="M3 5.2c2.9-1.5 6-1.5 9 0v13.4c-3-1.5-6.1-1.5-9 0z"/><path d="M21 5.2c-2.9-1.5-6-1.5-9 0v13.4c3-1.5 6.1-1.5 9 0z"/></g>
+  </defs></svg>
+
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#home" class="brand">
+        <span class="brand-mark"><img src="pictures/ebstar-mark-white.png" alt="" /></span>
+        <span class="brand-name">Ebenezer&nbsp;Tarubinga</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Sections">
+        <a href="#systems">Systems</a>
+        <a href="#publications">Papers</a>
+        <a href="#opensource">Open source</a>
+        <a href="#experience">Experience</a>
+        <a class="nav-cta" href="data/ebstar_cv.pdf" target="_blank" rel="noopener">CV ↓</a>
+      </nav>
+
+      <div class="nav-tools">
+        <button id="themeToggle" class="icon-btn" aria-label="Toggle colour theme" title="Toggle theme">
+          <svg class="i-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <button id="menuBtn" class="icon-btn menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero" id="home">
+    <div class="hero-grid reveal">
+      <div class="hero-text">
+        <p class="eyebrow"><span class="dot"></span> Open to ML and research-engineer roles, and research collaborations</p>
+
+        <h1>Ebenezer Tarubinga</h1>
+        <p class="role"><span class="mono">AI/ML Research Engineer</span> · Computer Vision · LLM Systems</p>
+
+        <p class="lede">
+          Research engineer who works on both experiments and deployed software. Studies how image models learn from a few labels, and why fault detectors miss problems that last. Five first-author papers, three peer-reviewed; peer reviewer for CVPR and Neural Networks. Builds language-model applications, search tools and camera-based detection, and turns research ideas into working code.
+        </p>
+        <p class="lede-2">Five first-author papers, three peer-reviewed · Peer reviewer for CVPR and Neural Networks · MSc AI, Korea University</p>
+
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#systems">See the work</a>
+          <a class="btn btn-ghost" href="data/ebstar_cv.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+
+        <div class="socials">
+          <a class="social" href="mailto:ebstarmusic@gmail.com" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg></a>
+          <a class="social" href="https://github.com/psychofict" target="_blank" rel="noopener" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 .5A11.5 11.5 0 0 0 .5 12a11.5 11.5 0 0 0 7.9 10.9c.6.1.8-.2.8-.5v-2c-3.2.7-3.9-1.4-3.9-1.4-.5-1.3-1.3-1.7-1.3-1.7-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.4 1 .1-.8.4-1.3.8-1.6-2.6-.3-5.3-1.3-5.3-5.7 0-1.3.5-2.3 1.2-3.1-.1-.3-.5-1.5.1-3.1 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17 5 18 5.3 18 5.3c.6 1.6.2 2.8.1 3.1.8.8 1.2 1.8 1.2 3.1 0 4.4-2.7 5.4-5.3 5.7.4.4.8 1.1.8 2.2v3.3c0 .3.2.6.8.5A11.5 11.5 0 0 0 23.5 12 11.5 11.5 0 0 0 12 .5z"/></svg></a>
+          <a class="social" href="https://scholar.google.com/citations?user=W818y-gAAAAJ&amp;hl=en" target="_blank" rel="noopener" title="Google Scholar" aria-label="Google Scholar"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.9V17h2V9zM6 13.7v3.2c0 1.6 2.7 3.1 6 3.1s6-1.5 6-3.1v-3.2l-6 3.3z"/></svg></a>
+          <a class="social" href="https://orcid.org/0009-0004-7340-1873" target="_blank" rel="me noopener" title="ORCID iD 0009-0004-7340-1873" aria-label="ORCID iD"><svg viewBox="0 0 256 256" width="19" height="19" aria-hidden="true"><path d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z" fill="#A6CE39"/><g fill="#fff"><path d="M86.3 186.2H70.9V79.1h15.4v107.1z"/><path d="M108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4z"/><path d="M88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></g></svg></a>
+          <a class="social" href="https://arxiv.org/search/cs?searchtype=author&amp;query=Tarubinga,+E" target="_blank" rel="noopener" title="arXiv" aria-label="arXiv papers"><span class="social-txt">arXiv</span></a>
+          <a class="social" href="https://huggingface.co/psychofict" target="_blank" rel="noopener" title="Hugging Face" aria-label="Hugging Face models"><span class="social-txt">HF</span></a>
+          <a class="social" href="https://www.linkedin.com/in/ebstar" target="_blank" rel="noopener" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M20.4 20.4h-3.5v-5.6c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.3v1.6h.1c.5-.9 1.6-1.9 3.4-1.9 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4A2 2 0 1 1 5.3 3.3a2 2 0 0 1 0 4.1zM7.1 20.4H3.6V9h3.5z"/></svg></a>
+        </div>
+      </div>
+
+      <div class="hero-photo">
+        <div class="photo-ring">
+          <img src="pictures/ebstar.png" alt="Ebenezer Tarubinga" width="208" height="208" />
+        </div>
+        <span class="loc-chip"><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg> Seoul, Korea</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS ===================== -->
+  <!-- Two tracks, three figures each, all taken from the CV. -->
+  <div class="stats reveal">
+    <p class="stats-cap">Building</p>
+    <div class="stat"><p class="stat-num">500+</p><p class="stat-lbl">Student users</p></div>
+    <div class="stat"><p class="stat-num">80,000+</p><p class="stat-lbl">Learning sessions</p></div>
+    <div class="stat"><p class="stat-num">10</p><p class="stat-lbl">PostgreSQL databases</p></div>
+    <p class="stats-cap">Research</p>
+    <div class="stat"><p class="stat-num">5</p><p class="stat-lbl">First-author papers</p></div>
+    <div class="stat"><p class="stat-num">3</p><p class="stat-lbl">Peer-reviewed papers</p></div>
+    <div class="stat"><p class="stat-num">1</p><p class="stat-lbl">Korean patent application</p></div>
+  </div>
+
+  <!-- ===================== SYSTEMS ===================== -->
+  <section class="section" id="systems">
+    <div class="section-head reveal">
+      <p class="kicker">01 — Building</p>
+      <h2>Systems</h2>
+      <p class="section-sub">
+        Production and platform work is described by what it does and what I built, not by whose
+        data is in it, so those repositories stay private.
+      </p>
+    </div>
+
+    <div class="filters reveal" id="sysFilters" role="group" aria-label="Filter systems">
+      <button class="chip active" data-filter="all">All <span class="chip-n">14</span></button>
+      <button class="chip" data-filter="production">Production <span class="chip-n">5</span></button>
+      <button class="chip" data-filter="platform">Platform <span class="chip-n">2</span></button>
+      <button class="chip" data-filter="applied">Applied AI <span class="chip-n">5</span></button>
+      <button class="chip" data-filter="fullstack">Full-stack <span class="chip-n">2</span></button>
+    </div>
+
+    <ol class="sysgrid reveal" id="sysGrid">
+
+      <li class="sys" data-cat="production">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-retrieval"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">01</span><h3>Search over utility-operations data</h3><span class="tag">Production · RAG</span></div>
+          <p class="sys-body">
+            Combines keyword search with search by meaning, reranks the results and reasons over a knowledge graph to give answers backed by evidence. Search quality is tested on a held-out set.
+          </p>
+          <div class="stack"><span>Hybrid RAG</span><span>Reranking</span><span>Knowledge graph</span><span class="stack-note">Private</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="production">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-agent"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">02</span><h3>Read-only AI assistant for water-grid work</h3><span class="tag">Production · Agents</span></div>
+          <p class="sys-body">
+            An assistant that calls tools for water-grid tasks but cannot change any data. Every tool call is checked, and it is tested with inputs designed to mislead it.
+          </p>
+          <div class="stack"><span>Tool calling</span><span>Guardrails</span><span>Eval harness</span><span class="stack-note">Private</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="production">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-twin"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">03</span><h3>Road-infrastructure digital twin</h3><span class="tag">Production · Digital twin</span></div>
+          <p class="sys-body">
+            Hardened a live 3D model of road infrastructure built with Three.js and PostGIS, taking a prototype toward certification.
+          </p>
+          <div class="stack"><span>Three.js</span><span>PostGIS</span><span class="stack-note">Private</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="production">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-failover"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">04</span><h3>Routing across language-model providers</h3><span class="tag">Production · LLM infra</span></div>
+          <p class="sys-body">
+            Sends requests to models from several providers. If one provider fails, a circuit breaker stops sending to it and switches to another.
+          </p>
+          <div class="stack"><span>Multi-provider routing</span><span>Circuit breaker</span><span class="stack-note">Private</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="production">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-camera"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">05</span><h3>Camera detection with YOLOv5 and OpenVINO</h3><span class="tag">Production · Edge AI</span></div>
+          <p class="sys-body">
+            YOLOv5 object detection run with OpenVINO on municipal camera hardware, connected over MQTT and serial links, and built to recover and keep working offline.
+          </p>
+          <div class="stack"><span>YOLOv5</span><span>OpenVINO</span><span>MQTT</span><span class="stack-note">Private</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="platform">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-db"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">06</span><h3>10-database PostgreSQL fleet behind PgBouncer</h3><span class="tag">Platform · Data</span></div>
+          <p class="sys-body">
+            Put the fleet behind PgBouncer, which shares database connections, and found a recurring job that read 54,000 rows every five minutes just to compute eight status flags.
+          </p>
+          <div class="stack"><span>PostgreSQL</span><span>PgBouncer</span><span class="stack-note">Private · architecture on request</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="platform">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-key"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">07</span><h3>OIDC sign-in and subscription access</h3><span class="tag">Platform · Identity</span></div>
+          <p class="sys-body">
+            Sign-in built on OIDC, the standard for checking who a user is, plus subscription-based access for a platform with several products.
+          </p>
+          <div class="stack"><span>OIDC</span><span class="stack-note">Private · architecture on request</span></div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="applied">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-shield"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">08</span><h3>Backdoor attacks on CLIP</h3><span class="tag tag-quiet">Applied AI · Adversarial ML</span></div>
+          <p class="sys-body">
+            Hidden triggers that change how CLIP behaves, made hard to notice by aligning them in CLIP’s shared image and text space. Reproduces and extends BadCLIP.
+          </p>
+          <div class="stack"><span>PyTorch</span><span>CLIP</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/badclip-backdoor-study" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1OnPxU3cuqhB0uwFL-8w2sg2gjNiUdZNB/view" target="_blank" rel="noopener">Slides</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="applied">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-graph"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">09</span><h3>Attacks that use links between labels</h3><span class="tag tag-quiet">Applied AI · Adversarial ML</span></div>
+          <p class="sys-body">
+            Small, targeted changes to an input that mislead classifiers which give one image several labels, by using which labels tend to appear together instead of treating each label alone.
+          </p>
+          <div class="stack"><span>PyTorch</span><span>Multi-label</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/semantic-adversarial-attacks-study" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/16gKQe9vyjaXc6fQhMEOzhQRfN6H8z__J/view" target="_blank" rel="noopener">Slides</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="applied">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-labels"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">10</span><h3>Semi-supervised segmentation baselines</h3><span class="tag tag-quiet">Applied AI · Segmentation</span></div>
+          <p class="sys-body">
+            A careful comparison of two standard ways to learn from unlabelled images: UniMatch, which asks for the same answer on lightly and heavily altered copies, and ST++, where a model learns from its own guesses.
+          </p>
+          <div class="stack"><span>PyTorch</span><span>UniMatch</span><span>ST++</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/semi-supervised-segmentation-baselines" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/1CRrbuWRL5Z9S_eKx_QkYUsb3n1NkhzUE/view" target="_blank" rel="noopener">Slides</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="applied">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-depth"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">11</span><h3>Monocular depth estimation</h3><span class="tag tag-quiet">Applied AI · 3D vision</span></div>
+          <p class="sys-body">
+            Depth and 3D point clouds from a single camera for autonomous driving on KITTI, with an improved pipeline that turns Depth Anything V2 depth maps into point clouds.
+          </p>
+          <div class="stack"><span>PyTorch</span><span>KITTI</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/depth-estimation-experiments" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="applied">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-context"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">12</span><h3>How much context language models really use</h3><span class="tag tag-quiet">Applied AI · LLMs</span></div>
+          <p class="sys-body">
+            Measured how much of a long input Llama-2-7B, Llama-3-8B, Mistral-7B and Qwen2-7B actually use, on retrieval and tracking tasks at 4K to 32K tokens. The repository reports about 6K, 14K, 11K and 18K.
+          </p>
+          <div class="stack"><span>PyTorch</span><span>Transformers</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/llm-effective-context-length" target="_blank" rel="noopener">Code</a>
+            <a href="https://drive.google.com/file/d/16obkOE5o65m8zrUtdMEZdOygMwHD6Aiu/view" target="_blank" rel="noopener">Slides</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="fullstack">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-leaf"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">13</span><h3>AgriLet, crop disease detection</h3><span class="tag tag-quiet">Full-stack</span></div>
+          <p class="sys-body">
+            Identifies crop diseases and scores their severity for smallholder farmers. Includes learning modules, community data contributions and downloadable datasets.
+          </p>
+          <div class="stack"><span>React</span><span>TypeScript</span><span>Prisma</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/agrilet" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </li>
+
+      <li class="sys" data-cat="fullstack">
+        <span class="sys-glyph"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#g-book"/></svg></span>
+        <div class="sys-main">
+          <div class="sys-head"><span class="sys-idx mono">14</span><h3>eLearn, an e-learning platform</h3><span class="tag tag-quiet">Full-stack</span></div>
+          <p class="sys-body">
+            O Level and A Level revision for African high-school students across 20+ subjects and 70+ lessons, with study streaks and a dashboard of learning progress.
+          </p>
+          <div class="stack"><span>React</span><span>Express</span><span>Prisma</span></div>
+          <div class="links">
+            <a href="https://github.com/psychofict/elearn" target="_blank" rel="noopener">Code</a>
+          </div>
+        </div>
+      </li>
+
+    </ol>
+
+    <button class="more-btn reveal" id="sysMore" type="button" aria-expanded="false">
+      <span class="more-label">Show all 14</span>
+      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+    </button>
+  </section>
+  <!-- ===================== PUBLICATIONS ===================== -->
+  <section class="section" id="publications">
+    <div class="section-head reveal">
+      <p class="kicker">02 — Research</p>
+      <h2>Papers</h2>
+      <p class="section-sub">
+        Five first-author papers: four on teaching image models to label every pixel from a few examples,
+        and one on detecting unusual meter readings in a deployed system. Three are peer-reviewed;
+        CW-BASS v2 and PixCon are preprints.
+      </p>
+    </div>
+
+    <div class="reveal">
+      <a class="orcid" href="https://orcid.org/0009-0004-7340-1873" target="_blank" rel="me noopener">
+        <svg viewBox="0 0 256 256" width="17" height="17" aria-hidden="true"><path d="M256 128c0 70.7-57.3 128-128 128S0 198.7 0 128 57.3 0 128 0s128 57.3 128 128z" fill="#A6CE39"/><g fill="#fff"><path d="M86.3 186.2H70.9V79.1h15.4v107.1z"/><path d="M108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7C191.7 111.2 178 93 148 93h-23.7v79.4z"/><path d="M88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></g></svg>
+        orcid.org/0009-0004-7340-1873
+      </a>
+      <p class="reviewer-pill"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.2c2.9-1.5 6-1.5 9 0v13.4c-3-1.5-6.1-1.5-9 0z"/><path d="M21 5.2c-2.9-1.5-6-1.5-9 0v13.4c3-1.5 6.1-1.5 9 0z"/></svg>Peer reviewer for CVPR and Neural Networks (Elsevier)</p>
+
+      <details class="disclose">
+        <summary>Research topics</summary>
+        <div class="topics">
+        <span>Semi-supervised semantic segmentation</span><span>Pseudo-label reliability</span>
+        <span>Uncertainty calibration</span><span>Contrastive learning</span>
+        <span>Dense prediction</span><span>Adaptive class rebalancing</span>
+        <span>Boundary supervision</span><span>Foundation models (DINOv2, ViT)</span>
+        <span>Time-series anomaly detection</span><span>Deployed AI systems</span>
+      </div>
+      </details>
+    </div>
+
+    <ol class="pubs reveal">
+
+      <li class="pub pub-new">
+        <div class="pub-grid pub-grid-wide">
+          <p class="pub-idx">01</p>
+          <div>
+            <div class="pub-meta">
+              <span class="venue">IAAI-27 · Accepted</span>
+              <span class="standing">First author · Industry research</span>
+            </div>
+            <h3>Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment</h3>
+            <p class="authors"><strong>Ebenezer Tarubinga</strong> et al.</p>
+            <p class="authors">Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27 · accepted</p>
+            <p class="pub-body">
+              The paper comes from a system that ranks a water utility’s meters each night so inspectors know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the detector stops seeing it.
+            </p>
+          </div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-grid">
+          <p class="pub-idx">02</p>
+          <div>
+            <div class="pub-meta">
+              <span class="venue">IEEE IJCNN 2025</span>
+              <span class="standing">First author · MSc research</span>
+            </div>
+            <h3>CW-BASS: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation</h3>
+            <p class="authors"><strong>Ebenezer Tarubinga</strong>, <a href="https://scholar.google.com/citations?user=uH_-hRUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Jenifer Kalafatovich</a>, <a href="https://pure.korea.ac.kr/en/persons/seong-whan-lee" target="_blank" rel="noopener">Seong-Whan Lee</a></p>
+            <p class="authors">IEEE International Joint Conference on Neural Networks (IJCNN), 2025 · DOI <a href="https://doi.org/10.1109/IJCNN64981.2025.11227871" target="_blank" rel="noopener">10.1109/IJCNN64981.2025.11227871</a></p>
+            <p class="pub-body">
+              Labels every pixel using few labelled images, weighting guessed labels by confidence, adapting acceptance thresholds, and adding object boundary guidance to reduce learning from its own mistakes.
+            </p>
+            <p class="result">
+              65.9 mIoU on Cityscapes with only 100 labelled images
+            </p>
+            <div class="links">
+              <a href="https://ieeexplore.ieee.org/abstract/document/11227871/" target="_blank" rel="noopener">IEEE</a>
+              <a href="https://arxiv.org/abs/2502.15152" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/psychofict/CW-BASS" target="_blank" rel="noopener">Code</a>
+              <a href="https://psychofict.github.io/CW-BASS/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+          <div class="pub-fig"><img src="pictures/cw-bass.png" alt="CW-BASS qualitative segmentation results" loading="lazy" /></div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-grid">
+          <p class="pub-idx">03</p>
+          <div>
+            <div class="pub-meta">
+              <span class="venue">Neural Networks 205</span>
+              <span class="standing">First author · MSc research</span>
+            </div>
+            <h3>FARCLUSS: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation</h3>
+            <p class="authors"><strong>Ebenezer Tarubinga</strong>, <a href="https://scholar.google.com/citations?user=uH_-hRUAAAAJ&amp;hl=en" target="_blank" rel="noopener">Jenifer Kalafatovich</a>, <a href="https://pure.korea.ac.kr/en/persons/seong-whan-lee" target="_blank" rel="noopener">Seong-Whan Lee</a></p>
+            <p class="authors">Neural Networks, vol. 205, article 109494 (2027) · DOI <a href="https://doi.org/10.1016/j.neunet.2026.109494" target="_blank" rel="noopener">10.1016/j.neunet.2026.109494</a></p>
+            <p class="pub-body">
+              Labels pixels with few labelled images by retaining several likely labels, reducing uncertain pixels' influence, rebalancing rare classes, and grouping same-class pixels to handle ambiguity and underrepresented categories.
+            </p>
+            <p class="result">
+              ResNet-101 with 1/8 of the labels: 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes
+            </p>
+            <div class="links">
+              <a href="https://doi.org/10.1016/j.neunet.2026.109494" target="_blank" rel="noopener">Elsevier</a>
+              <a href="https://arxiv.org/abs/2506.11142" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/psychofict/FARCLUSS" target="_blank" rel="noopener">Code</a>
+              <a href="https://psychofict.github.io/FARCLUSS/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+          <div class="pub-fig"><img src="pictures/farcluss.png" alt="FARCLUSS qualitative segmentation results" loading="lazy" /></div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-grid">
+          <p class="pub-idx">04</p>
+          <div>
+            <div class="pub-meta">
+              <span class="venue">arXiv 2026</span>
+              <span class="standing">First author · Independent research</span>
+            </div>
+            <h3>CW-BASS v2: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers</h3>
+            <p class="authors"><strong>Ebenezer Tarubinga</strong></p>
+            <p class="authors">arXiv:<a href="https://arxiv.org/abs/2608.12773" target="_blank" rel="noopener">2608.12773</a> (2026)</p>
+            <p class="pub-body">
+              Uses a gate calibrated on held-out data to select reliable pixel labels from a large pretrained teacher, helping a model learn from guesses with few labelled images.
+            </p>
+            <p class="result">
+              Pascal VOC with 1/8 of the labels: 86.19 ± 1.82 mIoU (3 seeds) · ADE20K 50.58, 1.5 above the strict-threshold reproduction
+            </p>
+            <div class="links">
+              <a href="https://arxiv.org/abs/2608.12773" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/psychofict/CW-BASS-v2" target="_blank" rel="noopener">Code</a>
+              <a href="https://psychofict.github.io/CW-BASS-v2/" target="_blank" rel="noopener">Project</a>
+              <a href="https://huggingface.co/psychofict" target="_blank" rel="noopener">Models</a>
+              <a href="https://huggingface.co/spaces/hugging-apps/cwbass-v2-segmentation" target="_blank" rel="noopener">Demo</a>
+            </div>
+          </div>
+          <div class="pub-fig"><img src="pictures/cwbass_v2_results.gif" alt="CW-BASS v2 qualitative segmentation results" loading="lazy" /></div>
+        </div>
+      </li>
+
+      <li class="pub">
+        <div class="pub-grid">
+          <p class="pub-idx">05</p>
+          <div>
+            <div class="pub-meta">
+              <span class="venue">arXiv 2026</span>
+              <span class="standing">First author · Independent research</span>
+            </div>
+            <h3>PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation</h3>
+            <p class="authors"><strong>Ebenezer Tarubinga</strong></p>
+            <p class="authors">arXiv:<a href="https://arxiv.org/abs/2607.03068" target="_blank" rel="noopener">2607.03068</a> (2026) · under review</p>
+            <p class="pub-body">
+              Uses trustworthy pixels as examples for grouping matching classes during training, helping label every pixel with few labelled images without adding work at prediction time.
+            </p>
+            <p class="result">
+              Pascal VOC with 1/8 of the labels: 87.90 mIoU (3-seed mean) against 87.01 for the matched reproduction
+            </p>
+            <div class="links">
+              <a href="https://arxiv.org/abs/2607.03068" target="_blank" rel="noopener">arXiv</a>
+              <a href="https://github.com/psychofict/PixCon" target="_blank" rel="noopener">Code</a>
+              <a href="https://psychofict.github.io/PixCon/" target="_blank" rel="noopener">Project</a>
+            </div>
+          </div>
+          <div class="pub-fig"><img src="pictures/pixcon_results.gif" alt="PixCon qualitative segmentation results" loading="lazy" /></div>
+        </div>
+      </li>
+
+    </ol>
+
+    <p class="kicker block-kicker reveal">Research highlights: what the papers found</p>
+    <div class="side-grid reveal">
+      <div class="side">
+        <h3>MSc research: CW-BASS and FARCLUSS</h3>
+        <p>
+          Both teach a model to label every pixel of an image from a few labelled examples, using DeepLabV3+ with
+          ResNet-50/101 on Pascal VOC 2012 and Cityscapes. mIoU measures how well predicted regions overlap the true
+          ones. CW-BASS reached 65.9 mIoU on Cityscapes with only 100 labelled images. FARCLUSS reached 78.2 on
+          Pascal VOC and 78.5 on Cityscapes with ResNet-101 and 1/8 of the labels.
+        </p>
+      </div>
+      <div class="side">
+        <h3>Independent foundation-model research: CW-BASS v2 and PixCon</h3>
+        <p>
+          The same problem on a large pretrained vision model, DINOv2-Base (ViT-B/14) with DPT-lite, tested on Pascal
+          VOC, Cityscapes and ADE20K. With 1/8 of the Pascal VOC labels, CW-BASS v2 reached 86.19 ± 1.82 mIoU over
+          three seeds, and 50.58 on ADE20K, 1.5 above the strict-threshold reproduction. PixCon reached 87.90
+          (three-seed mean) against 87.01 for the matched reproduction, and adds no parameters at prediction time.
+        </p>
+      </div>
+      <div class="side">
+        <h3>Deployed-system research: IAAI-27</h3>
+        <p>
+          The accepted IAAI-27 paper comes from a system that ranks a water utility’s meters each night so inspectors
+          know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the
+          detector stops seeing it.
+        </p>
+      </div>
+      <div class="side">
+        <h3>Peer review</h3>
+        <p>
+          Reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural
+          Networks, Elsevier’s journal.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================== OPEN SOURCE ===================== -->
+  <section class="section" id="opensource">
+    <div class="section-head reveal">
+      <p class="kicker">03 — Released</p>
+      <h2>Open source</h2>
+      <p class="section-sub">
+        Selected open-source engineering, plus the code behind each paper.
+      </p>
+    </div>
+
+    <ul class="oss reveal">
+
+      <li class="oss-row">
+        <div class="oss-id">
+          <a class="oss-name mono" href="https://github.com/psychofict/hwpkit" target="_blank" rel="noopener">hwpkit</a>
+          <span class="lang" data-lang="Python">Python</span>
+          <span class="tag-quiet tag">PyPI</span>
+        </div>
+        <p class="oss-body">
+          Reads and edits Korean HWP/HWPX documents in pure Python: pulls out text for search, fills in forms, and rewrites files without breaking them. Published on PyPI.
+        </p>
+        <div class="links">
+          <a href="https://github.com/psychofict/hwpkit" target="_blank" rel="noopener">Code</a>
+          <a href="https://pypi.org/project/hwpkit/" target="_blank" rel="noopener">PyPI</a>
+        </div>
+      </li>
+
+      <li class="oss-row">
+        <div class="oss-id">
+          <a class="oss-name mono" href="https://github.com/psychofict/codexwatch" target="_blank" rel="noopener">codexwatch</a>
+          <span class="lang" data-lang="Python">Python</span>
+        </div>
+        <p class="oss-body">
+          Tracks Codex usage and token spend on your own machine, removes duplicate records and explains quota use, in a terminal view and a dashboard. Its README reports scanning 1.85 GB of logs across 59 sessions in about 2 seconds.
+        </p>
+        <div class="links">
+          <a href="https://github.com/psychofict/codexwatch" target="_blank" rel="noopener">Code</a>
+        </div>
+      </li>
+
+      <li class="oss-row">
+        <div class="oss-id">
+          <a class="oss-name mono" href="https://github.com/psychofict/claudehop" target="_blank" rel="noopener">claudehop / codexhop</a>
+          <span class="lang" data-lang="Python">Python</span>
+        </div>
+        <p class="oss-body">
+          Small Python tools with no dependencies for switching Claude Code and OpenAI Codex accounts or provider profiles across terminals.
+        </p>
+        <div class="links">
+          <a href="https://github.com/psychofict/claudehop" target="_blank" rel="noopener">claudehop</a>
+          <a href="https://github.com/psychofict/codexhop" target="_blank" rel="noopener">codexhop</a>
+        </div>
+      </li>
+
+      <li class="oss-row">
+        <div class="oss-id">
+          <a class="oss-name mono" href="https://github.com/psychofict/tzohar-engine" target="_blank" rel="noopener">tzohar-engine</a>
+          <span class="lang" data-lang="TypeScript">TypeScript</span>
+          <span class="tag-quiet tag">Apache-2.0</span>
+        </div>
+        <p class="oss-body">
+          A framework for personal and academic websites. It builds pages from typed sections, pulls in ORCID and BibTeX records, and its licence leaves the owner holding their own copy.
+        </p>
+        <div class="links">
+          <a href="https://github.com/psychofict/tzohar-engine" target="_blank" rel="noopener">Code</a>
+        </div>
+      </li>
+
+      <li class="oss-row">
+        <div class="oss-id">
+          <span class="oss-name mono">Paper code</span>
+          <span class="lang" data-lang="Python">Python</span>
+          <span class="tag-quiet tag">4 repositories</span>
+        </div>
+        <p class="oss-body">
+          Training code for the four segmentation papers. The IAAI-27 work runs on employer systems, so its code stays private.
+        </p>
+        <div class="links">
+          <a href="https://github.com/psychofict/CW-BASS" target="_blank" rel="noopener">CW-BASS</a>
+          <a href="https://github.com/psychofict/FARCLUSS" target="_blank" rel="noopener">FARCLUSS</a>
+          <a href="https://github.com/psychofict/CW-BASS-v2" target="_blank" rel="noopener">CW-BASS v2</a>
+          <a href="https://github.com/psychofict/PixCon" target="_blank" rel="noopener">PixCon</a>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ===================== EXPERIENCE ===================== -->
+  <section class="section" id="experience">
+    <div class="section-head reveal">
+      <p class="kicker">04 — Path</p>
+      <h2>Experience</h2>
+    </div>
+
+    <div class="roles reveal">
+
+      <article class="role-card">
+        <div class="role-logo"><img src="pictures/gractor.png" alt="" /></div>
+        <div>
+          <div class="role-head">
+            <h3>AI/ML Engineer</h3>
+            <span class="badge-now">Now</span>
+          </div>
+          <p class="role-org">Gractor</p>
+          <p class="role-when mono">Sep 2025 – Present · Seoul, Korea</p>
+          <ul class="role-points">
+            <li>Built search over utility-operations records that matches by keyword and by meaning, reranks results and follows links between records, giving source-backed answers; tested its quality on a held-out set.</li>
+            <li>Built a read-only assistant for water-grid operations that calls tools, checks every request at the tool boundary, and is tested against deliberately hostile inputs.</li>
+            <li>Set up automatic fallback across language-model providers; deployed YOLOv5/OpenVINO object detection on municipal cameras, with MQTT/serial links and recovery that works offline.</li>
+            <li>Hardened a live digital twin of roads (Three.js, PostGIS), taking a prototype toward certification.</li>
+            <li>Led the study behind a first-author paper accepted at IAAI-27, on faults that hide in a meter’s own history.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role-card">
+        <div class="role-logo"><img src="pictures/ku_logo.png" alt="" /></div>
+        <div>
+          <div class="role-head">
+            <h3>Research Engineer, Pattern Recognition &amp; Machine Learning Lab</h3>
+          </div>
+          <p class="role-org">Korea University</p>
+          <p class="role-when mono">Aug 2023 – Aug 2025 · Seoul, Korea</p>
+          <ul class="role-points">
+            <li>Led first-author MSc research on CW-BASS and FARCLUSS, which help models label image regions from a few examples without reinforcing their own wrong guesses.</li>
+            <li>Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).</li>
+            <li>Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="role-card">
+        <div class="role-logo"><img src="pictures/glit-logo.png" alt="" /></div>
+        <div>
+          <div class="role-head">
+            <h3>AI Software Engineer</h3>
+          </div>
+          <p class="role-org">GliT</p>
+          <p class="role-when mono">Jan 2019 – Jan 2021 · Hybrid</p>
+          <ul class="role-points">
+            <li>Built mobile and web learning products end to end that work offline, used by 500+ students across 80,000+ learning sessions.</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="side-grid reveal">
+      <div class="side">
+        <div class="side-logos"><img src="pictures/ku_logo.png" alt="" loading="lazy" /></div>
+        <h3>MSc, Artificial Intelligence</h3>
+        <p class="mono">Korea University, Seoul · 2023–2026 · GPA 3.78/4.0</p>
+        <p>
+          Advisor:
+          <a href="https://pure.korea.ac.kr/en/persons/seong-whan-lee" target="_blank" rel="noopener">Prof. Seong-Whan Lee</a>
+          (IEEE Fellow).
+        </p>
+        <div class="awards">
+          <span>Global Korea Scholarship (sole Zimbabwean awardee)</span>
+          <span class="plain">BK21 Research Fellowship</span>
+        </div>
+      </div>
+
+      <div class="side">
+        <h3>Patent application</h3>
+        <p class="mono">Republic of Korea · application filed</p>
+        <p>
+          “Real-time object detection method, recording medium and device performing the same”
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SKILLS ===================== -->
+  <section class="section" id="skills">
+    <div class="section-head reveal">
+      <p class="kicker">05 — Toolkit</p>
+      <h2>Skills</h2>
+      <p class="section-sub">Every row opens to the full list.</p>
+    </div>
+
+    <div class="skills reveal" id="skills-list">
+      <div class="skill-row"><span class="skill-cat">ML / Research</span><div class="pills"><span>PyTorch</span><span>TensorFlow</span><span>CUDA</span><span>DINOv2</span><span>ViT</span><span>ResNet</span><span>DeepLabV3+</span><span>Semi-supervised learning</span><span>Semantic segmentation</span><span>Contrastive learning</span><span>Calibration</span><span>Uncertainty</span><span>Adversarial ML</span><span>OpenCV</span><span>ONNX</span><span>OpenVINO</span><span>Weights &amp; Biases</span></div></div>
+      <div class="skill-row"><span class="skill-cat">LLM systems</span><div class="pills"><span>Hybrid RAG</span><span>Reranking</span><span>Knowledge graphs</span><span>Tool-calling agents</span><span>LangGraph</span><span>MCP</span><span>Evaluation harnesses</span><span>Adversarial testing</span><span>Guardrails</span><span>Multi-provider routing</span><span>OpenAI</span><span>Anthropic Claude</span><span>HyperCLOVA X</span><span>Hugging Face</span></div></div>
+      <div class="skill-row"><span class="skill-cat">Engineering</span><div class="pills"><span>Python</span><span>C++</span><span>TypeScript</span><span>JavaScript</span><span>FastAPI</span><span>PostgreSQL</span><span>PostGIS</span><span>OpenSearch</span><span>Redis</span><span>MongoDB</span><span>Docker</span><span>Kubernetes</span><span>AWS</span><span>Linux</span><span>MQTT</span><span>Prometheus</span><span>Grafana</span></div></div>
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATES ===================== -->
+  <!-- The issuer is the claim, so eight marks in a strip say it in one row.
+       The course titles are the detail, and detail belongs behind a click. -->
+  <section class="section" id="certificates">
+    <div class="section-head reveal">
+      <p class="kicker">06 — Credentials</p>
+      <h2>Certifications</h2>
+    </div>
+
+    <div class="reveal">
+      <ul class="marks">
+        <li class="mark" title="IBM — Applied AI Professional Certificate"><img src="pictures/ibm.svg" alt="IBM" loading="lazy" /></li>
+        <li class="mark" title="Northwestern University — Modern Robotics Specialization"><img src="pictures/northwestern.svg" alt="Northwestern University" loading="lazy" /></li>
+        <li class="mark" title="Amazon Web Services — Semantic Segmentation with SageMaker"><img src="pictures/aws.svg" alt="Amazon Web Services" loading="lazy" /></li>
+        <li class="mark" title="Microsoft — ML Pipelines with Azure ML Studio"><img src="pictures/azure.svg" alt="Microsoft" loading="lazy" /></li>
+        <li class="mark" title="Google — Foundations of Project Management"><img src="pictures/google.svg" alt="Google" loading="lazy" /></li>
+        <li class="mark" title="Emory University — Neuroscience"><img src="pictures/emory.svg" alt="Emory University" loading="lazy" /></li>
+        <li class="mark" title="MIT — Game Development with Scratch"><img src="pictures/mit.svg" alt="MIT" loading="lazy" /></li>
+      </ul>
+
+      <details class="disclose">
+        <summary>All eight, with titles</summary>
+        <ul class="cert-list">
+          <li><span class="cert-org">IBM</span><span class="cert-name">Applied AI Professional Certificate</span></li>
+          <li><span class="cert-org">Northwestern University</span><span class="cert-name">Modern Robotics Specialization</span></li>
+          <li><span class="cert-org">Amazon Web Services</span><span class="cert-name">Semantic Segmentation with SageMaker</span></li>
+          <li><span class="cert-org">Microsoft</span><span class="cert-name">ML Pipelines with Azure ML Studio</span></li>
+          <li><span class="cert-org">Google</span><span class="cert-name">Foundations of Project Management</span></li>
+          <li><span class="cert-org">Amazon Web Services</span><span class="cert-name">AWS S3 Basics</span></li>
+          <li><span class="cert-org">Emory University</span><span class="cert-name">Neuroscience</span></li>
+          <li><span class="cert-org">MIT</span><span class="cert-name">Game Development with Scratch</span></li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- ===================== QUESTIONS ===================== -->
+  <section class="section" id="faq">
+    <div class="section-head reveal">
+      <p class="kicker">07 — Questions</p>
+      <h2>Questions</h2>
+    </div>
+
+    <div class="faq reveal">
+
+      <div class="faq-item">
+        <h3>What does Ebenezer Tarubinga do?</h3>
+        <p>Ebenezer Tarubinga, also known as Ebstar, is an AI/ML engineer at Gractor in Seoul. He builds language-model applications, tools that search data and answer with sources, and object-detection systems for camera hardware. He also researches how image models learn from a few labels and how to detect unusual readings over time.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What is his current role?</h3>
+        <p>AI/ML Engineer at Gractor in Seoul, Korea, since September 2025. He built search over utility-operations records, a read-only assistant for water-grid operations, automatic fallback across language-model providers and YOLOv5/OpenVINO detection on municipal cameras, hardened a road digital twin, and led the study behind his IAAI-27 paper.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What does his research cover?</h3>
+        <p>Four papers study image segmentation: labelling every region of an image while using few labelled examples. They are CW-BASS, FARCLUSS, CW-BASS v2 and PixCon. Another studies why a detector can miss lasting faults in meter readings. Three papers are peer-reviewed; CW-BASS v2 and PixCon are preprints, with PixCon under review.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What is his IAAI-27 paper about?</h3>
+        <p>“Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment” is accepted at IAAI-27, held with AAAI-27. It comes from a system that ranks meters nightly for inspection. A detector compares new readings with past readings; a lasting fault, such as a slow leak, can enter that history and stop looking unusual.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Does he review for conferences and journals?</h3>
+        <p>Yes. He is a peer reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What is CW-BASS v2?</h3>
+        <p>A first-author preprint (arXiv:2608.12773, 2026). It decides which of a large pretrained teacher model’s guessed labels are safe to learn from, using a small held-out set to set the bar, and was tested across six DINOv2 teacher settings. With 1/8 of the Pascal VOC labels it reaches 86.19 ± 1.82 mIoU over three seeds.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What is PixCon?</h3>
+        <p>A first-author preprint (arXiv:2607.03068, 2026), under review. During training it learns only from pixels it can trust, and it adds nothing at prediction time. With 1/8 of the Pascal VOC labels it reaches 87.90 mIoU (3-seed mean), against 87.01 for the matched reproduction.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What has he released as open source?</h3>
+        <p><strong>hwpkit:</strong> reads and edits Korean HWP/HWPX documents in pure Python, published on PyPI. <strong>codexwatch:</strong> tracks Codex usage and token spend on your own machine. <strong>claudehop</strong> and <strong>codexhop:</strong> small Python tools for switching Claude Code and OpenAI Codex accounts across terminals. Also tzohar-engine, a framework for personal and academic websites, and the code for the four segmentation papers.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>What did he study and research at Korea University?</h3>
+        <p>An MSc in Artificial Intelligence, 2023–2026, GPA 3.78/4.0, advised by Prof. Seong-Whan Lee (IEEE Fellow). He was a Research Engineer in the Pattern Recognition &amp; Machine Learning Lab from August 2023 to August 2025, holds the Global Korea Scholarship (sole Zimbabwean awardee) and a BK21 Research Fellowship, and is a co-inventor on a Korean patent application for real-time object detection.</p>
+      </div>
+
+      <div class="faq-item">
+        <h3>Is he open to new work?</h3>
+        <p>Open to ML and research-engineer roles, and to research collaborations.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CLOSING ===================== -->
+  <section class="closing reveal">
+    <div class="closing-inner">
+      <h2>Let's build something that ships.</h2>
+      <p>Open to ML and research-engineer roles, and to research collaborations.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="mailto:ebstarmusic@gmail.com">Get in touch</a>
+        <a class="btn btn-ghost" href="data/ebstar_cv.pdf" target="_blank" rel="noopener">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer>
+    <p>© 2026 Ebenezer Tarubinga</p>
+    <nav class="footer-links" aria-label="Elsewhere">
+      <a href="https://ebstar.co/about" target="_blank" rel="noopener">About</a>
+      <a href="https://github.com/psychofict" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://scholar.google.com/citations?user=W818y-gAAAAJ&amp;hl=en" target="_blank" rel="noopener">Scholar</a>
+      <a href="https://orcid.org/0009-0004-7340-1873" target="_blank" rel="me noopener">ORCID</a>
+      <a href="https://huggingface.co/psychofict" target="_blank" rel="noopener">Hugging Face</a>
+      <a href="https://www.linkedin.com/in/ebstar" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://ebstar.co" target="_blank" rel="noopener">ebstar.co</a>
+    </nav>
+  </footer>
+  <script>
+    // ---- Vendor marks on skill pills and project tags ----
+    // Served from simpleicons' CDN, which returns a single-colour SVG per slug.
+    // A name with no mark gets a dot rather than a gap, so the row still reads
+    // as a list; a mark that fails to load degrades to the same dot.
+    (function () {
+      var SLUG = {
+        "LangGraph": "langgraph", "OpenAI": "openai", "Anthropic Claude": "anthropic",
+        "Hugging Face": "huggingface",
+        "PyTorch": "pytorch", "TensorFlow": "tensorflow", "OpenCV": "opencv",
+        "scikit-learn": "scikitlearn", "NumPy": "numpy", "Pandas": "pandas", "SciPy": "scipy",
+        "YOLOv5": "yolo", "OpenVINO": "intel", "ONNX": "onnx", "CUDA": "nvidia",
+        "Weights & Biases": "weightsandbiases",
+        "FastAPI": "fastapi", "Flask": "flask", "Node.js": "nodedotjs", "Express": "express",
+        "SQLAlchemy": "sqlalchemy", "Prisma": "prisma", "PostgreSQL + PostGIS": "postgresql",
+        "PostGIS": "postgresql", "PostgreSQL": "postgresql", "Linux": "linux", "MongoDB": "mongodb", "Redis": "redis",
+        "OpenSearch": "opensearch", "SQLite": "sqlite",
+        "React 19": "react", "React": "react", "TypeScript": "typescript",
+        "Next.js": "nextdotjs", "Three.js": "threedotjs", "MapLibre": "maplibre",
+        "ECharts": "apacheecharts", "Tailwind": "tailwindcss", "Radix UI": "radixui",
+        "Framer Motion": "framer", "Vite": "vite",
+        "Docker": "docker", "Kubernetes": "kubernetes", "Nginx": "nginx",
+        "Prometheus": "prometheus", "Grafana": "grafana", "Mosquitto MQTT": "mqtt",
+        "MQTT": "mqtt", "Vercel": "vercel", "Cloudflare": "cloudflare",
+        "GitHub Actions": "githubactions",
+        "Python": "python", "JavaScript": "javascript", "C++": "cplusplus",
+        "Postgres": "postgresql", "Transformers": "huggingface",
+        "Java": "openjdk", "Bash": "gnubash"
+      };
+      var LOCAL = { "AWS": "pictures/aws.svg", "OpenAI": "pictures/openai.svg" };
+      function src(label) {
+        if (LOCAL[label]) return LOCAL[label];
+        return SLUG[label] ? "https://cdn.simpleicons.org/" + SLUG[label] : null;
+      }
+      document.querySelectorAll(".pills > span").forEach(function (el) {
+        var url = src(el.textContent.trim());
+        if (!url) {
+          var dot = document.createElement("span");
+          dot.className = "skill-dot";
+          el.insertBefore(dot, el.firstChild);
+          return;
+        }
+        var ico = new Image(18, 18);
+        ico.className = "skill-ico"; ico.alt = ""; ico.loading = "lazy";
+        ico.onerror = function () {
+          var d = document.createElement("span"); d.className = "skill-dot"; this.replaceWith(d);
+        };
+        ico.src = url;
+        el.insertBefore(ico, el.firstChild);
+      });
+      document.querySelectorAll(".stack span").forEach(function (el) {
+        var url = src(el.textContent.trim());
+        if (!url) return;
+        var ico = new Image(13, 13);
+        ico.className = "tag-ico"; ico.alt = ""; ico.loading = "lazy";
+        ico.onerror = function () { this.remove(); };
+        ico.src = url;
+        el.insertBefore(ico, el.firstChild);
+      });
+    })();
+
+    // ---- Theme toggle ----
+    // Resolve the *effective* theme first, so the first click always flips what
+    // the visitor is actually looking at, including on the system default.
+    (function () {
+      var root = document.documentElement;
+      document.getElementById('themeToggle').addEventListener('click', function () {
+        var explicit = root.getAttribute('data-theme');
+        var effective = explicit || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var next = effective === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try { localStorage.setItem('theme', next); } catch (e) {}
+      });
+    })();
+
+    // ---- Mobile menu ----
+    (function () {
+      var navLinks = document.getElementById('navLinks');
+      var btn = document.getElementById('menuBtn');
+      btn.addEventListener('click', function () {
+        var open = navLinks.classList.toggle('open');
+        btn.setAttribute('aria-expanded', String(open));
+      });
+      navLinks.querySelectorAll('a').forEach(function (a) {
+        a.addEventListener('click', function () {
+          navLinks.classList.remove('open');
+          btn.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+
+    // ---- Nav background on scroll ----
+    (function () {
+      var nav = document.getElementById('nav');
+      var onScroll = function () { nav.classList.toggle('scrolled', window.scrollY > 8); };
+      onScroll();
+      addEventListener('scroll', onScroll, { passive: true });
+    })();
+
+    // ---- Scroll reveal ----
+    (function () {
+      var els = document.querySelectorAll('.reveal');
+      if (!('IntersectionObserver' in window)) {
+        els.forEach(function (el) { el.classList.add('in'); });
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        });
+      }, { threshold: 0.08 });
+      els.forEach(function (el) { io.observe(el); });
+    })();
+
+    // ---- Active nav link ----
+    (function () {
+      var links = [].slice.call(document.querySelectorAll('.nav-links a[href^="#"]'));
+      var secs = links.map(function (l) { return document.querySelector(l.getAttribute('href')); }).filter(Boolean);
+      if (!secs.length || !('IntersectionObserver' in window)) return;
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id); });
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      secs.forEach(function (s) { spy.observe(s); });
+    })();
+
+    // ---- Systems: filter, plus a preview so the page opens short ----
+    // Six rows is roughly one and a half phone screens. A filter is always
+    // shown whole, because the largest bucket is five.
+    (function () {
+      var PREVIEW = 6;
+      var filters = document.getElementById('sysFilters');
+      var grid = document.getElementById('sysGrid');
+      var more = document.getElementById('sysMore');
+      if (!filters || !grid || !more) return;
+
+      var rows = [].slice.call(grid.querySelectorAll('.sys'));
+      var label = more.querySelector('.more-label');
+      var filter = 'all';
+      var expanded = false;
+
+      function render() {
+        var shown = 0;
+        rows.forEach(function (row) {
+          var matches = filter === 'all' || row.getAttribute('data-cat') === filter;
+          var capped = filter === 'all' && !expanded && shown >= PREVIEW;
+          row.hidden = !matches || capped;
+          if (matches && !capped) shown++;
+        });
+        var capping = filter === 'all' && rows.length > PREVIEW;
+        more.hidden = !capping;
+        more.setAttribute('aria-expanded', String(expanded));
+        label.textContent = expanded ? 'Show fewer' : 'Show all ' + rows.length;
+        more.classList.toggle('is-open', expanded);
+      }
+
+      filters.addEventListener('click', function (ev) {
+        var btn = ev.target.closest('.chip');
+        if (!btn) return;
+        filters.querySelectorAll('.chip').forEach(function (c) { c.classList.remove('active'); });
+        btn.classList.add('active');
+        filter = btn.getAttribute('data-filter');
+        expanded = false;
+        render();
+      });
+
+      more.addEventListener('click', function () {
+        expanded = !expanded;
+        render();
+        if (!expanded) grid.scrollIntoView({ block: 'start', behavior: 'smooth' });
+      });
+
+      render();
+    })();
+
+    // ---- Skills: show a row's first few, open the rest on demand ----
+    (function () {
+      // A long pill such as "Model Context Protocol" takes a whole row on a
+      // phone, so the cap is a function of width, not a constant.
+      var CAP = window.matchMedia('(max-width: 780px)').matches ? 4 : 8;
+      document.querySelectorAll('#skills-list .pills').forEach(function (row) {
+        var items = [].slice.call(row.children);
+        if (items.length <= CAP + 1) return;
+        var hidden = items.slice(CAP);
+        hidden.forEach(function (el) { el.hidden = true; });
+        var btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'pill-more';
+        btn.textContent = '+' + hidden.length;
+        btn.setAttribute('aria-label', 'Show ' + hidden.length + ' more');
+        btn.addEventListener('click', function () {
+          hidden.forEach(function (el) { el.hidden = false; });
+          btn.remove();
+        });
+        row.appendChild(btn);
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "Ebenezer Tarubinga",
+  "description": "Ebenezer Tarubinga, AI/ML research engineer in Seoul. Five first-author papers, three peer-reviewed (IJCNN 2025, Neural Networks, IAAI-27). Peer reviewer for CVPR and Neural Networks.",
+  "url": "https://psychofict.github.io",
+  "type": "WebSite",
+  "language": "en",
+  "llms": "https://psychofict.github.io/llms.txt",
+  "services": "https://psychofict.github.io/ai/service.json",
+  "updated": "2026-12-03",
+  "faq": "https://psychofict.github.io/ai/faq.json"
+}

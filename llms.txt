@@ -1,0 +1,182 @@
+# Ebenezer Tarubinga
+
+> Ebenezer Tarubinga, AI/ML research engineer in Seoul. Five first-author papers, three peer-reviewed (IJCNN 2025, Neural Networks, IAAI-27). Peer reviewer for CVPR and Neural Networks.
+
+This file describes https://psychofict.github.io, the official site of Ebenezer Tarubinga. It is built from the site's own pages and was last built on 2026-12-03.
+
+## What it does
+
+- Builds production AI systems: search, assistants and camera-based detection for city infrastructure
+- Researches how image models learn from a few labels, and why fault detectors miss problems that last
+- Five first-author papers, three peer-reviewed: IJCNN 2025, Neural Networks and IAAI-27 (accepted)
+- Peer reviewer for CVPR and Neural Networks (Elsevier)
+- Releases open-source tools and the training code behind the segmentation papers
+- Open to ML and research-engineer roles, and to research collaborations
+
+## Ebenezer Tarubinga
+Source: [https://psychofict.github.io/](https://psychofict.github.io/)
+
+Open to ML and research-engineer roles, and research collaborations
+Ebenezer Tarubinga
+AI/ML Research Engineer · Computer Vision · LLM Systems
+Research engineer who works on both experiments and deployed software. Studies how image models learn from a few labels, and why fault detectors miss problems that last. Five first-author papers, three peer-reviewed; peer reviewer for CVPR and Neural Networks. Builds language-model applications, search tools and camera-based detection, and turns research ideas into working code.
+Five first-author papers, three peer-reviewed · Peer reviewer for CVPR and Neural Networks · MSc AI, Korea University
+Building
+500+
+Student users
+80,000+
+Learning sessions
+PostgreSQL databases
+Research
+First-author papers
+Peer-reviewed papers
+Korean patent application
+01 — Building
+### Systems
+Production and platform work is described by what it does and what I built, not by whose data is in it, so those repositories stay private.
+### Search over utility-operations data
+Combines keyword search with search by meaning, reranks the results and reasons over a knowledge graph to give answers backed by evidence. Search quality is tested on a held-out set.
+### Read-only AI assistant for water-grid work
+An assistant that calls tools for water-grid tasks but cannot change any data. Every tool call is checked, and it is tested with inputs designed to mislead it.
+### Road-infrastructure digital twin
+Hardened a live 3D model of road infrastructure built with Three.js and PostGIS, taking a prototype toward certification.
+### Routing across language-model providers
+Sends requests to models from several providers. If one provider fails, a circuit breaker stops sending to it and switches to another.
+### Camera detection with YOLOv5 and OpenVINO
+YOLOv5 object detection run with OpenVINO on municipal camera hardware, connected over MQTT and serial links, and built to recover and keep working offline.
+### 10-database PostgreSQL fleet behind PgBouncer
+Put the fleet behind PgBouncer, which shares database connections, and found a recurring job that read 54,000 rows every five minutes just to compute eight status flags.
+### OIDC sign-in and subscription access
+Sign-in built on OIDC, the standard for checking who a user is, plus subscription-based access for a platform with several products.
+### Backdoor attacks on CLIP
+Hidden triggers that change how CLIP behaves, made hard to notice by aligning them in CLIP’s shared image and text space. Reproduces and extends BadCLIP.
+### Attacks that use links between labels
+Small, targeted changes to an input that mislead classifiers which give one image several labels, by using which labels tend to appear together instead of treating each label alone.
+### Semi-supervised segmentation baselines
+A careful comparison of two standard ways to learn from unlabelled images: UniMatch, which asks for the same answer on lightly and heavily altered copies, and ST++, where a model learns from its own guesses.
+### Monocular depth estimation
+Depth and 3D point clouds from a single camera for autonomous driving on KITTI, with an improved pipeline that turns Depth Anything V2 depth maps into point clouds.
+### How much context language models really use
+Measured how much of a long input Llama-2-7B, Llama-3-8B, Mistral-7B and Qwen2-7B actually use, on retrieval and tracking tasks at 4K to 32K tokens. The repository reports about 6K, 14K, 11K and 18K.
+### AgriLet, crop disease detection
+Identifies crop diseases and scores their severity for smallholder farmers. Includes learning modules, community data contributions and downloadable datasets.
+### eLearn, an e-learning platform
+O Level and A Level revision for African high-school students across 20+ subjects and 70+ lessons, with study streaks and a dashboard of learning progress.
+02 — Research
+### Papers
+Five first-author papers: four on teaching image models to label every pixel from a few examples, and one on detecting unusual meter readings in a deployed system. Three are peer-reviewed; CW-BASS v2 and PixCon are preprints.
+Peer reviewer for CVPR and Neural Networks (Elsevier)
+Research topics
+### Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment
+Ebenezer Tarubinga et al.
+Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27 · accepted
+The paper comes from a system that ranks a water utility’s meters each night so inspectors know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the detector stops seeing it.
+### CW-BASS: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation
+Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee
+IEEE International Joint Conference on Neural Networks (IJCNN), 2025 · DOI 10.1109/IJCNN64981.2025.11227871
+Labels every pixel using few labelled images, weighting guessed labels by confidence, adapting acceptance thresholds, and adding object boundary guidance to reduce learning from its own mistakes.
+65.9 mIoU on Cityscapes with only 100 labelled images
+### FARCLUSS: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation
+Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee
+Neural Networks, vol. 205, article 109494 (2027) · DOI 10.1016/j.neunet.2026.109494
+Labels pixels with few labelled images by retaining several likely labels, reducing uncertain pixels' influence, rebalancing rare classes, and grouping same-class pixels to handle ambiguity and underrepresented categories.
+ResNet-101 with 1/8 of the labels: 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes
+### CW-BASS v2: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers
+Ebenezer Tarubinga
+arXiv: 2608.12773 (2026)
+Uses a gate calibrated on held-out data to select reliable pixel labels from a large pretrained teacher, helping a model learn from guesses with few labelled images.
+Pascal VOC with 1/8 of the labels: 86.19 ± 1.82 mIoU (3 seeds) · ADE20K 50.58, 1.5 above the strict-threshold reproduction
+### PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
+Ebenezer Tarubinga
+arXiv: 2607.03068 (2026) · under review
+Uses trustworthy pixels as examples for grouping matching classes during training, helping label every pixel with few labelled images without adding work at prediction time.
+Pascal VOC with 1/8 of the labels: 87.90 mIoU (3-seed mean) against 87.01 for the matched reproduction
+Research highlights: what the papers found
+### MSc research: CW-BASS and FARCLUSS
+Both teach a model to label every pixel of an image from a few labelled examples, using DeepLabV3+ with ResNet-50/101 on Pascal VOC 2012 and Cityscapes. mIoU measures how well predicted regions overlap the true ones. CW-BASS reached 65.9 mIoU on Cityscapes with only 100 labelled images. FARCLUSS reached 78.2 on Pascal VOC and 78.5 on Cityscapes with ResNet-101 and 1/8 of the labels.
+### Independent foundation-model research: CW-BASS v2 and PixCon
+The same problem on a large pretrained vision model, DINOv2-Base (ViT-B/14) with DPT-lite, tested on Pascal VOC, Cityscapes and ADE20K. With 1/8 of the Pascal VOC labels, CW-BASS v2 reached 86.19 ± 1.82 mIoU over three seeds, and 50.58 on ADE20K, 1.5 above the strict-threshold reproduction. PixCon reached 87.90 (three-seed mean) against 87.01 for the matched reproduction, and adds no parameters at prediction time.
+### Deployed-system research: IAAI-27
+The accepted IAAI-27 paper comes from a system that ranks a water utility’s meters each night so inspectors know where to look first. It shows how a fault that lasts can become part of a meter’s own history, so the detector stops seeing it.
+### Peer review
+Reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal.
+03 — Released
+### Open source
+Selected open-source engineering, plus the code behind each paper.
+Reads and edits Korean HWP/HWPX documents in pure Python: pulls out text for search, fills in forms, and rewrites files without breaking them. Published on PyPI.
+Tracks Codex usage and token spend on your own machine, removes duplicate records and explains quota use, in a terminal view and a dashboard. Its README reports scanning 1.85 GB of logs across 59 sessions in about 2 seconds.
+Small Python tools with no dependencies for switching Claude Code and OpenAI Codex accounts or provider profiles across terminals.
+A framework for personal and academic websites. It builds pages from typed sections, pulls in ORCID and BibTeX records, and its licence leaves the owner holding their own copy.
+Training code for the four segmentation papers. The IAAI-27 work runs on employer systems, so its code stays private.
+04 — Path
+### Experience
+### AI/ML Engineer
+Gractor
+Sep 2025 – Present · Seoul, Korea
+- Built search over utility-operations records that matches by keyword and by meaning, reranks results and follows links between records, giving source-backed answers; tested its quality on a held-out set.
+- Built a read-only assistant for water-grid operations that calls tools, checks every request at the tool boundary, and is tested against deliberately hostile inputs.
+- Set up automatic fallback across language-model providers; deployed YOLOv5/OpenVINO object detection on municipal cameras, with MQTT/serial links and recovery that works offline.
+- Hardened a live digital twin of roads (Three.js, PostGIS), taking a prototype toward certification.
+- Led the study behind a first-author paper accepted at IAAI-27, on faults that hide in a meter’s own history.
+### Research Engineer, Pattern Recognition & Machine Learning Lab
+Korea University
+Aug 2023 – Aug 2025 · Seoul, Korea
+- Led first-author MSc research on CW-BASS and FARCLUSS, which help models label image regions from a few examples without reinforcing their own wrong guesses.
+- Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).
+- Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.
+### AI Software Engineer
+GliT
+Jan 2019 – Jan 2021 · Hybrid
+- Built mobile and web learning products end to end that work offline, used by 500+ students across 80,000+ learning sessions.
+### MSc, Artificial Intelligence
+Korea University, Seoul · 2023–2026 · GPA 3.78/4.0
+Advisor: Prof. Seong-Whan Lee (IEEE Fellow).
+### Patent application
+Republic of Korea · application filed
+“Real-time object detection method, recording medium and device performing the same”
+05 — Toolkit
+### Skills
+Every row opens to the full list.
+06 — Credentials
+### Certifications
+All eight, with titles
+- IBM Applied AI Professional Certificate
+- Northwestern University Modern Robotics Specialization
+- Amazon Web Services Semantic Segmentation with SageMaker
+- Microsoft ML Pipelines with Azure ML Studio
+- Google Foundations of Project Management
+- Amazon Web Services AWS S3 Basics
+- Emory University Neuroscience
+- MIT Game Development with Scratch
+07 — Questions
+### Questions
+### What does Ebenezer Tarubinga do?
+Ebenezer Tarubinga, also known as Ebstar, is an AI/ML engineer at Gractor in Seoul. He builds language-model applications, tools that search data and answer with sources, and object-detection systems for camera hardware. He also researches how image models learn from a few labels and how to detect unusual readings over time.
+### What is his current role?
+AI/ML Engineer at Gractor in Seoul, Korea, since September 2025. He built search over utility-operations records, a read-only assistant for water-grid operations, automatic fallback across language-model providers and YOLOv5/OpenVINO detection on municipal cameras, hardened a road digital twin, and led the study behind his IAAI-27 paper.
+### What does his research cover?
+Four papers study image segmentation: labelling every region of an image while using few labelled examples. They are CW-BASS, FARCLUSS, CW-BASS v2 and PixCon. Another studies why a detector can miss lasting faults in meter readings. Three papers are peer-reviewed; CW-BASS v2 and PixCon are preprints, with PixCon under review.
+### What is his IAAI-27 paper about?
+“Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment” is accepted at IAAI-27, held with AAAI-27. It comes from a system that ranks meters nightly for inspection. A detector compares new readings with past readings; a lasting fault, such as a slow leak, can enter that history and stop looking unusual.
+### Does he review for conferences and journals?
+Yes. He is a peer reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal.
+### What is CW-BASS v2?
+A first-author preprint (arXiv:2608.12773, 2026). It decides which of a large pretrained teacher model’s guessed labels are safe to learn from, using a small held-out set to set the bar, and was tested across six DINOv2 teacher settings. With 1/8 of the Pascal VOC labels it reaches 86.19 ± 1.82 mIoU over three seeds.
+### What is PixCon?
+A first-author preprint (arXiv:2607.03068, 2026), under review. During training it learns only from pixels it can trust, and it adds nothing at prediction time. With 1/8 of the Pascal VOC labels it reaches 87.90 mIoU (3-seed mean), against 87.01 for the matched reproduction.
+### What has he released as open source?
+hwpkit: reads and edits Korean HWP/HWPX documents in pure Python, published on PyPI. codexwatch: tracks Codex usage and token spend on your own machine. claudehop and codexhop: small Python tools for switching Claude Code and OpenAI Codex accounts across terminals. Also tzohar-engine, a framework for personal and academic websites, and the code for the four segmentation papers.
+### What did he study and research at Korea University?
+An MSc in Artificial Intelligence, 2023–2026, GPA 3.78/4.0, advised by Prof. Seong-Whan Lee (IEEE Fellow). He was a Research Engineer in the Pattern Recognition & Machine Learning Lab from August 2023 to August 2025, holds the Global Korea Scholarship (sole Zimbabwean awardee) and a BK21 Research Fellowship, and is a co-inventor on a Korean patent application for real-time object detection.
+### Is he open to new work?
+Open to ML and research-engineer roles, and to research collaborations.
+### Let's build something that ships.
+Open to ML and research-engineer roles, and to research collaborations.
+
+## Optional
+
+- [Full text of every page](https://psychofict.github.io/llms-full.txt)
+- [Summary, JSON](https://psychofict.github.io/ai/summary.json)
+- [Services, JSON](https://psychofict.github.io/ai/service.json)
+- [Frequently asked questions, JSON](https://psychofict.github.io/ai/faq.json)
+- [AI usage policy](https://psychofict.github.io/.well-known/ai.txt)

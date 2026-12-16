@@ -1,0 +1,528 @@
+# Ebenezer Tarubinga
+
+> Ebenezer Tarubinga builds AI across the whole stack: first-author research in semi-supervised segmentation, production AI systems, and web and mobile products he engineered end to end. Seoul, Korea.
+
+This file describes https://psychofict.github.io, the official site of Ebenezer Tarubinga. It is built from the site's own pages and was last built on 2026-12-16.
+
+## What it does
+
+- Builds AI across the whole stack: trains and evaluates models, builds the systems around them and ships the web and mobile products that use them
+- Five first-author papers, three peer-reviewed: IJCNN 2025, Neural Networks and IAAI-27 (accepted), in semi-supervised segmentation and time-series anomaly detection
+- Peer reviewer for CVPR and Neural Networks (Elsevier)
+- AI systems: tool-calling agents, search that answers with sources, a multi-provider model gateway, guardrails and object detection on camera hardware
+- AI/ML engineer at Gractor in Seoul; founder of Ebenworks, where he designed, engineered and built every product end to end
+- Backend, web and mobile: Python and FastAPI, PostgreSQL, Next.js, React Native and Expo, identity and billing, with millions of lines of production code
+- Publishes open-source tools on PyPI and the training code behind the segmentation papers
+- Open to senior AI and research engineering roles, and to research collaborations
+
+## Ebenezer Tarubinga
+Source: [https://psychofict.github.io/](https://psychofict.github.io/)
+
+E b e n e z e r Tarubinga
+Models Systems Products
+I train the models, build the systems around them and ship the products that use them, from the first experiment to production.
+Cut-out and lime mask: CW-BASS v2, my own model, Pascal VOC weights trained on 1/8 of the labels.
+Models, systems and products, from the first experiment to the thing people use every day.
+### From paper to production
+I’m Ebenezer, an AI engineer in Seoul. I work across the whole path a model takes: the research that finds what works, the training and evaluation that prove it, and the systems and products that put it in front of people.
+At Gractor I build production machine learning for utilities and infrastructure. My research at Korea University’s Pattern Recognition & Machine Learning Lab produced first-author papers on label-efficient semantic segmentation, and my industry work added one on why fault detectors miss problems that last. I also founded Ebenworks, where I designed and built a portfolio of AI products end to end.
+Based in: Seoul, Korea
+Role: AI/ML Engineer, Gractor
+Founder: Ebenworks
+Papers: Five first-author, three peer-reviewed
+Reviewer: CVPR, Neural Networks
+Education: MSc in AI, Korea University
+From: Bulawayo, Zimbabwe
+### Impact and results
+First-author papers
+5 5
+Three peer-reviewed: IJCNN 2025, Neural Networks and IAAI-27, plus two preprints.
+Users on Imali AI
+1,000+ 1,000+
+The WhatsApp business agent I designed and built (November 2026).
+Anomaly detection in production
+Nightly
+Ranks a utility’s whole smart-meter fleet by fault risk every night. The study behind it was accepted at IAAI-27.
+Open-source repositories
+16 16
+Four are packages on PyPI; four hold the code for the papers.
+PyPI downloads
+50,000+ 50,000+
+Four Python packages since June 2026, mirrors excluded (pypistats.org).
+Reviewer roles
+2 2
+Peer reviewer for CVPR and Neural Networks (Elsevier).
+### Selected work
+One or two projects from each field I work in.
+### Label-efficient semantic segmentation
+Semi-supervised learning
+CW-BASS, FARCLUSS, CW-BASS v2 and PixCon: four first-author papers on training segmentation models with a fraction of the labels, up to foundation-model teachers.
+PyTorch, DINOv2, DeepLabV3+, Pascal VOC, Cityscapes
+### Anomaly detection for smart-meter fleets
+Anomaly detection
+A nightly service that ranks a utility’s whole meter fleet by fault risk and sorts each case by type and urgency. The study behind it was accepted at IAAI-27.
+PyTorch, Time-series, FastAPI, PostgreSQL
+### Imali AI
+Tool-calling agent on WhatsApp
+Runs a shop’s sales, stock and books on WhatsApp: the owner sends a text, voice note or receipt photo and an agent records it. More than 1,000 users.
+Python, FastAPI, WhatsApp Cloud API, PostgreSQL
+### Chingu Care AI
+Real-time voice and a safety classifier
+A voice companion that calls older parents in Korean or English, reminds them about medicines and tells the family how each day went. Its own trained model checks every sentence for an emergency, even when every model provider is down.
+Python, FastAPI, WebSockets, Expo
+### Njere Engine
+Model gateway and failover
+One model API for every product, with failover across providers, privacy rules in code and safe rollout of new models on live traffic.
+Python, FastAPI, MCP, WebSockets
+### Incident platform with a 3D digital twin
+Detection, calibration and real-time 3D
+Incident events from roadside AI camera poles, live on a 3D model of the road, with alerts and standard traffic feeds. Built for an international motorway field trial.
+Three.js, PostGIS, MQTT, YOLOv8
+### Phila Health Ecosystem
+On-device models in offline health software
+Health software that keeps working with no connection, from community health workers and clinics to hospitals, with FHIR and DHIS2 exchange.
+Svelte, IndexedDB, FHIR R4, DHIS2
+### claudehop, codexhop and codexwatch
+Tools for AI coding agents
+Three Python packages on PyPI. claudehop and codexhop move running Claude Code and Codex sessions to another account or provider with one command; codexwatch shows where Codex tokens, cost and plan limits go.
+Python, PyPI, Claude Code, OpenAI
+View all projects
+### Every project, taken apart
+Each system: what it does, what I did, the stack and how the pieces connect.
+NLP and LLM agents Tool-calling agent
+02.01 · Ebenworks · 2026
+### Imali AI
+Runs a shop’s sales, stock and books on WhatsApp. The owner sends a text, voice note or receipt photo, and an AI agent records it and answers the shop’s customers.
+Built the agent loop: text, voice notes and receipt photos become one input, and deterministic checks on consent, amounts, dates and exchange rates run before anything is saved.
+Designed the double-entry ledger behind every sale, receipt, invoice and wage.
+Routed models by country, so each market’s data rules are enforced in code.
+Shipped an offline-first phone app that writes each sale to SQLite first and replays it safely when the connection returns.
+Architecture: WhatsApp to Webhook to Agent to Ledger to Reports
+Python, FastAPI, PostgreSQL, Redis, WhatsApp Cloud API, Next.js, Expo, AWS
+Figure: Fig. 02.01 A voice note on a shop counter lands as a line in the ledger.
+MLOps and LLMOps Model gateway and failover
+02.02 · Ebenworks · 2026
+### Njere Engine
+One model API that every Ebenworks product calls, with failover across model providers, so a product keeps answering when one provider fails.
+Built failover across providers with clear errors, so one provider’s outage never looks like the whole service is down.
+Put the privacy rules in code: each product reaches only the providers its privacy notice names, and prompts and replies are not stored.
+Made model upgrades safe: a candidate model is tried on a sample of live calls and compared on errors, speed and cost before it takes over.
+Added tools for AI agents over MCP, plus realtime voice and batch endpoints.
+Architecture: Product call (one API) to Rules (per product) to Failover + Candidate model to Model providers (several clouds)
+A new model takes over only after it has been compared on live traffic.
+Python, FastAPI, PostgreSQL, WebSockets, React
+Figure: Fig. 02.02 One connection in. When a provider fails, the switchboard reroutes the call to the next one.
+Edge AI On-device models, offline first
+02.03 · Ebenworks · 2026
+### Phila Health Ecosystem
+Health software that keeps working with no connection, from community health workers and clinics to hospitals and district health offices.
+Built offline-first sync: each device works on its own and syncs with a clinic or hosted server whenever a connection is there, with conflicts handled on the server.
+Encrypted patient records on the device.
+Wrote one FHIR R4 mapping shared by the app and the server, tested for parity, and DHIS2 reporting for districts.
+Built an offline drafting assistant that keeps only sentences it can cite from the app’s own guidance, with optional on-device models.
+Architecture: Device to Encrypted store to Sync queue to Clinic server to FHIR, DHIS2
+Svelte, TypeScript, IndexedDB, Python, FHIR R4, DHIS2, ONNX, Expo
+Figure: Fig. 02.03 A health worker’s device carries records between village, clinic and hospital, signal or not.
+Time-series ML Anomaly detection
+02.04 · Gractor · 2026
+### Anomaly detection and triage for smart-meter fleets
+A nightly service that ranks every meter in a utility’s fleet by how likely it is to be leaking or faulty, sorts each flagged meter by type and urgency, and keeps the evidence an inspector needs.
+Designed and built the whole service: data intake, behaviour-based grouping of meters, detection, ranking, operator screens, reports and APIs for other systems.
+Trained and compared several model families (recurrent autoencoders, per-meter forecasters, a time-series foundation model, gradient boosting) on one protocol; a model ships only if it beats the one in use.
+Built the evaluation on physics-based synthetic fault injection, separating “did something change today” from “is it faulty now”.
+Set it up as a production ML system: monthly retraining that replaces the live model only after a head-to-head win, drift checks, tested backups and a local LLM for explanations.
+Architecture: Meter readings (hourly) to Behaviour groups (refit weekly) to Detection models (scored nightly) to Triage (type and urgency) to Operator screens (and APIs)
+A new model replaces the live one only after it wins a head-to-head test.
+Python, PyTorch, Chronos-Bolt, scikit-learn, FastAPI, PostgreSQL, Docker, vLLM
+Figure: Fig. 02.04 A fleet of meters; the one whose readings break its own pattern is ringed for inspection.
+Speech AI Real-time voice and a safety classifier
+02.05 · Ebenworks · 2026
+### Chingu Care AI
+An AI companion that talks with older parents in Korean or English, reminds them about medicines, checks every sentence for an emergency and tells the family how each day went. Official launch March 2027.
+Built a real-time voice call engine with swappable speech and model providers.
+Trained an emergency classifier that reads every sentence and keeps working when every model provider is down.
+Kept speech in-country on self-hosted models.
+Verified Google Play and App Store subscriptions on the server.
+Architecture: Call to Speech to text to Companion to Emergency gate to Family summary
+Python, FastAPI, PostgreSQL, WebSockets, Next.js, Expo, AWS, OpenTelemetry
+Figure: Fig. 02.05 A daily call to a parent at home becomes a short note for the family.
+NLP and LLM agents Tool calling over a knowledge graph
+02.06 · Gractor · 2026
+### Read-only AI assistant over an operations knowledge graph
+A tool-calling assistant that answers operators’ questions about live utility data in Korean or English. It reads but never writes, and outside AI agents can use it over MCP.
+Built the operator dashboard and its bilingual assistant over a live utility data platform, read-only by design.
+Generalised it into a framework that brings the same assistant to new domains through plugins, and wrote the domain plugins.
+Audited the assistant against real operator questions and fixed arithmetic, aggregation and made-up answers by moving every figure into a tool.
+Opened its read tools to outside AI agents over MCP, with a token per client and a log of every call.
+Architecture: Operator question (Korean or English) to LLM planner (local model) to Read-only tools (knowledge graph) to Answer (with charts and links)
+The assistant can read live data but has no tool that writes.
+Python, FastAPI, Flask, TypeDB, vLLM, MCP, ECharts
+Figure: Fig. 02.06 The assistant reads the knowledge graph and has no tool that writes.
+NLP and LLM agents Document AI
+02.07 · Ebenworks · 2026
+### BidWright Tender AI
+Reads a whole tender, lists every requirement with its page, drafts a response in the company’s voice and scores it the way an evaluator would.
+Built tender matching that ranks every open tender against the company’s profile, so weak matches never show.
+Wrote a claims filter that traces every drafted claim to what the supplier provided and turns anything untraceable into a placeholder.
+Built a daily tender feed from public procurement sources in several countries.
+Shipped Jira and Confluence apps on Atlassian Forge, and an evaluation gate in CI.
+Architecture: Tender feed to Embeddings to Rerank to Draft to Claims filter
+Next.js, Python, PostgreSQL, Embeddings, Atlassian Forge, Expo
+Figure: Fig. 02.07 Each requirement lifts off the tender and lands as a checked line, with a score beside it.
+Speech AI Voice agent
+02.08 · Ebenworks, with Statotech · 2026
+### Phendula AI
+A voice receptionist for business websites. A visitor asks out loud and hears an answer drawn only from that business’s published facts; anything else gets the business’s phone number or email.
+Built the voice agent on LiveKit Agents: listening, speech to text and back, and the reply model.
+Added a safety layer: a per-business fact pack with a source for every fact, an AI notice in the greeting, an emergency line and fixed answers for risky topics.
+Built a pack builder that drafts a business’s fact pack from its website, quoting the page behind every fact, for review before it goes live.
+Shipped an embeddable widget with live captions and a consent notice, and usage metering per client.
+Architecture: Visitor (asks by voice) to Speech to text (realtime) to Fact pack + Safety layer to Spoken reply (with captions)
+A question outside the business’s published facts gets its phone number or email, never a guess.
+Python, LiveKit Agents, Realtime voice, JavaScript, Docker
+Figure: Fig. 02.08 A spoken question is answered from the business’s own fact cards.
+Time-series ML Sensor event detection
+02.09 · Gractor · 2026
+### Event detection for structural-safety sensors
+A per-sensor alarm rule for tilt sensors on retaining walls, derived from each sensor’s own history and validated by replaying its full record, with the daily batch that raises and clears events.
+Audited an existing alarm pipeline against its specification and its data.
+Derived the event rule from a national design guideline and each sensor’s history, compared the candidates and validated the chosen rule on every sensor’s full history.
+Benchmarked LSTM and GRU forecasters against a linear baseline across seeds with bootstrap intervals, and wrote scripts that re-check every reported figure.
+Built the first version of the daily batch that raises and clears events, then handed it over for production.
+Architecture: Tilt sensors (daily readings) to Daily peaks (per sensor) to Event rule (from its own history) to Raise or clear (to the operators)
+Validated by replaying every sensor’s full history before it shipped.
+Python, OpenSearch, PyTorch, LSTM, GRU, Java
+Figure: Fig. 02.09 Sensors along a retaining wall; the one that tips past its own history raises an event.
+Full-stack products Sign-in, billing and mail
+02.10 · Ebenworks · 2026
+### The shared platform behind every product
+One sign-in, billing and mail layer under every Ebenworks product, so no product stores a password, takes a payment or sends mail on its own. The company site sits on top, in nine languages.
+Built an OAuth 2.0 sign-in service with single sign-on across every product and phone app, passkeys as a second factor, and billing per organisation.
+Wrote an integration kit that gives every Next.js, Expo and FastAPI product the same sign-in, billing and mail.
+Built a mail service every product sends through, held by contract tests that fail the build if anything a product relies on changes.
+Built the company site in nine languages, with an AI requirements interview that keeps working when its database is down.
+Architecture: Products (web and phone) to Sign-in (single sign-on) to Billing (per organisation) to Mail (one service)
+No product stores a password or takes a payment itself.
+Next.js, TypeScript, PostgreSQL, OAuth 2.0, WebAuthn, Docker
+Figure: Fig. 02.10 Every product docks into one base for sign-in, billing and mail.
+Full-stack products Website engine
+02.11 · Ebenworks, with Statotech · 2026
+### Tzohar Sites
+Designs, builds and launches websites. Each client site is a configured, themed instance of one Next.js engine, edited in Tzohar Studio with AI writing help.
+Built a configuration-driven engine: each site’s identity is one validated file, features switch on per site, and pages are built from typed sections.
+Made Studio publishing atomic: a page and its images always go live together.
+Automated setup and deployment for every client site, in five languages.
+Architecture: Site config to Engine to Studio drafts to Atomic commit to Deploy
+Next.js, React, TypeScript, Zod, next-intl, PostgreSQL, Vercel
+Figure: Fig. 02.11 One brief goes in; a row of different sites comes out.
+Full-stack products Music label platform
+02.12 · Ebenworks · 2026
+### Izwi Music OS
+A record-label operating system: the public site, fan store and club, an artist portal, and a back office for contracts, royalty splits and finance.
+Built one codebase that serves many labels, with paying labels on their own database and domain.
+Built royalty import from distributors’ statements, matched to tracks and split per artist.
+Added a brand writer whose drafts pass a facts check, measured on an evaluation set.
+Architecture: Label to Tenant registry to Own deploy to Own databases to Royalties
+Next.js, Payload CMS, Prisma, PostgreSQL, LiveKit
+Figure: Fig. 02.12 Releases earn, and the money splits into each artist’s share.
+Computer vision Detection, calibration and real-time 3D
+02.13 · Gractor · 2025–2026
+### Real-time incident platform with a 3D digital twin
+Takes incident events from roadside AI camera poles, shows them live on a 3D model of the road, raises alerts and publishes the events in standard traffic-data formats. Built for an international motorway field trial.
+Built the whole platform: MQTT event intake, the event store, the live 3D control view, monitoring and alerting.
+Carried it through the field trial, tracing data faults to their source, from an edge device’s clock offset to silent data loss.
+Published the events as DATEX II and navigation-app incident feeds, validated against the official schemas.
+Calibrated the pole cameras to place vehicles in a replay view; earlier, collected and annotated field video and fine-tuned YOLOv8 on it.
+Architecture: Roadside AI poles (detection at the edge) to Event intake (MQTT) to Event store (PostGIS) to 3D twin and alerts (live control view)
+Every event also leaves as a DATEX II feed for traffic systems.
+Python, FastAPI, React, Three.js, PostGIS, MQTT, Redis, Grafana, YOLOv8
+Figure: Fig. 02.13 Roadside cameras flag an event, and the alert spreads to the control room.
+Full-stack products Web and mobile apps
+02.14 · Ebenworks · 2026
+### A–Z Dates
+A date guide with one checked idea for every letter of the alphabet, city by city, with maps, date courses, a quiz and a paid concierge.
+Built a static-site generator with pre-rendering, so search engines see every city page in full.
+Wrote native age checks on Android and iPhone (Google Play Age Signals, Apple’s Declared Age Range), offered to the app as one call that stores nothing.
+Built a paid AI concierge that answers only from each city’s verified entries.
+Added voice and video date calls, and end-to-end device tests.
+Architecture: City data to Generator to Pre-render to Web app to Concierge
+JavaScript, Node.js, PWA, Expo, Swift, Kotlin, LiveKit
+Figure: Fig. 02.14 A route through the city, from coffee to dinner.
+Full-stack products Community platform
+02.15 · Ebenworks, with Statotech · 2026
+### Diaspry Community OS
+A website and member registry for diaspora associations: members, events, notices, a photo archive and arrival guides, with each community owning its data.
+Built a configuration-driven site: every community’s wording, photos and country facts come from its own pack.
+Kept each community’s member data apart from every other community’s.
+Built an AI intake that interviews a committee and writes up their requirements as they talk.
+Architecture: Community pack to Build to Own database to Member site to AI intake
+Next.js, Prisma, PostgreSQL, Auth.js, LiveKit, Algolia
+Figure: Fig. 02.15 Each community keeps its data on its own island, joined to a shared hall.
+Full-stack products Sports platform
+02.16 · Ebenworks, with Statotech · 2026
+### StatoSports
+A multi-tenant football tournament platform: organisers run groups, brackets, teams and referees live, and fans follow along. Built jointly with Statotech’s developers.
+Built cross-tournament match feeders that fill a fixture from another event’s result.
+Built share cards that composite real images into 1200×630 previews, with sponsor-logo swaps for dark backgrounds.
+Imported a real tournament’s data, ported its design as a theme pack, and ran search and accessibility passes.
+Architecture: Organisation to Tournament to Match feeders to Live table to Share card
+Next.js, Prisma, PostgreSQL, NextAuth, Tailwind
+Figure: Fig. 02.16 Matches climb the bracket to the trophy.
+### The whole stack
+Six layers, from training a model to running it in production. Each one has shipped work behind it.
+01 / 06
+### Models and research
+Semi-supervised segmentation with foundation-model teachers, trained across GPUs, plus small models I train for production.
+PyTorch, CUDA, DINOv2, DeepLabV3+, Contrastive learning, ONNX
+CW-BASS v2
+PixCon
+FARCLUSS
+Chingu Care AI emergency model
+02 / 06
+### Training and evaluation
+Held-out sets, multi-seed results and evaluation gates in CI that fail a release when a model regresses.
+Weights & Biases, Evaluation harnesses, Calibration, Synthetic fault injection, GitHub Actions
+Imali AI eval gate
+BidWright evals
+Njere shadow traffic
+IAAI-27
+03 / 06
+### AI systems
+Tool-calling agents, hybrid retrieval, guardrails, model gateways and voice agents, running in production.
+Tool-calling agents, Hybrid RAG, Reranking, MCP, Claude Agent SDK, LiveKit, Anthropic Claude, OpenAI
+Imali AI agent
+Njere Engine
+Anomaly detection
+Chingu voice calls
+04 / 06
+### Backend and data
+Python and TypeScript services, ledgers, health-data standards, sign-in and billing.
+Python, FastAPI, PostgreSQL, PostGIS, Redis, Prisma, FHIR R4, OAuth 2.0
+Double-entry ledger
+Shared sign-in
+Phila sync
+BidWright feed
+05 / 06
+### Web and mobile
+Next.js and Svelte on the web, Expo and native modules on phones, offline first where connections fail.
+Next.js, React, TypeScript, Svelte, Expo, Swift, Kotlin, Three.js
+Phila offline apps
+A–Z Dates
+Tzohar Sites
+Digital twin
+06 / 06
+### Infrastructure
+Containers on AWS, Vercel and on-premise servers, managed Postgres, telemetry and self-hosted inference.
+Docker, AWS, Vercel, Linux, MQTT, OpenTelemetry, Grafana, Sentry
+Incident platform
+Shared platform
+Model retraining
+Provider failover
+### Research
+Five first-author papers, three peer-reviewed. Peer reviewer for CVPR and Neural Networks (Elsevier).
+Time-series ML Anomaly detection
+IAAI-27 · Accepted · First author · industry research
+### Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment
+Ebenezer Tarubinga et al.
+Innovative Applications of Artificial Intelligence (IAAI-27), held with AAAI-27
+From a deployed system that ranks a utility’s meters each night: a fault that lasts can become part of a meter’s own reference history, so the detector stops seeing it.
+Figure: Fig. 04.01 Schematic, not data: a lasting fault drifts into the meter’s reference, so the detector’s score fades back under the alert line
+Computer vision Semi-supervised segmentation
+IEEE IJCNN 2025 · Published · First author · MSc research
+### CW-BASS: Confidence-Weighted Boundary-Aware Learning for Semi-Supervised Semantic Segmentation
+Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee
+IEEE International Joint Conference on Neural Networks (IJCNN 2025)
+Weights each guessed label by its confidence, adapts the acceptance threshold as training goes, and sharpens predictions at object edges. 65.9 mIoU on Cityscapes with 100 labelled images.
+Figure: Fig. 04.02 Cityscapes: the input photo and CW-BASS’s labels for each pixel
+Computer vision Semi-supervised segmentation
+Neural Networks · Published · First author · MSc research
+### FARCLUSS: Fuzzy Adaptive Rebalancing and Contrastive Uncertainty Learning for Semi-Supervised Semantic Segmentation
+Ebenezer Tarubinga, Jenifer Kalafatovich, Seong-Whan Lee
+Neural Networks, vol. 205, article 109494 (Elsevier)
+Keeps the few likeliest labels for each uncertain pixel instead of discarding it, weights it by its uncertainty and rebalances toward rare classes. 78.2 mIoU on Pascal VOC and 78.5 on Cityscapes with 1/8 of the labels.
+Figure: Fig. 04.03 Cityscapes: the input photo and FARCLUSS’s labels for each pixel
+Computer vision Semi-supervised segmentation
+arXiv 2026 · Preprint · First author · independent research
+### CW-BASS v2: Saturation-Aware Pseudo-Label Selection for Semi-Supervised Segmentation under Foundation-Model Teachers
+Ebenezer Tarubinga
+arXiv:2608.12773 (2026)
+With a strong teacher like DINOv2, confidence saturates and strict filtering can hurt. A gate calibrated on held-out data decides when to filter. 86.19 ± 1.82 mIoU on Pascal VOC with 1/8 of the labels, over three seeds.
+Figure: Fig. 04.04 Cityscapes: the input photo and CW-BASS v2’s labels for each pixel
+Computer vision Semi-supervised segmentation
+arXiv 2026 · Under review · First author · independent research
+### PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation
+Ebenezer Tarubinga
+arXiv:2607.03068 (2026)
+Stores labelled pixel features only where the student already agrees with the true label, and trains on them with a contrastive loss that is dropped at inference. 87.90 mIoU on Pascal VOC with 1/8 of the labels, three-seed mean.
+Figure: Fig. 04.05 Cityscapes: the input photo and PixCon’s labels for each pixel
+### Studies and reproductions
+### Backdoor attacks on CLIP
+Hidden triggers that change how CLIP behaves, made hard to notice by aligning them in CLIP’s shared image and text space. Reproduces and extends BadCLIP.
+### Attacks that use links between labels
+Small, targeted changes that mislead classifiers giving one image several labels, by using which labels tend to appear together.
+### Monocular depth estimation
+Depth and 3D point clouds from a single camera for autonomous driving on KITTI, with a pipeline that turns Depth Anything V2 depth maps into point clouds.
+### How much context language models really use
+Measured how much of a long input Llama-2-7B, Llama-3-8B, Mistral-7B and Qwen2-7B actually use, on retrieval and tracking tasks at 4K to 32K tokens: about 6K, 14K, 11K and 18K.
+### Open source
+The code behind the papers, a benchmark, tools other engineers install, and public builds from hackathons.
+### Code for the papers
+Training and evaluation code for the four segmentation papers, in PyTorch. The IAAI-27 work runs on employer systems, so its code stays private.
+IEEE IJCNN 2025
+Confidence-weighted pseudo-labels and boundary-aware learning.
+Neural Networks, Elsevier
+Fuzzy pseudo-labels, uncertainty weighting and rebalancing toward rare classes.
+arXiv 2026
+A calibrated gate for a foundation-model teacher’s pseudo-labels, with models and a demo on Hugging Face.
+arXiv 2026
+Pixel contrastive learning on clean positives, with no cost at inference.
+### Tools and libraries
+### tillbench
+Python
+A benchmark of 120 small-business bookkeeping tasks for AI systems, in four currencies, with messages in isiZulu, chiShona and Kiswahili.
+Install: github.com/ebenworks-systems/tillbench
+### hwpkit
+Python
+Reads, fills and edits Korean HWP and HWPX documents in pure Python, with no Hancom install and no Windows.
+Install: pip install hwpkit
+### Claude Usage Widget
+Python
+A live system-tray widget for Claude Code plan limits (5h/7d), plus local token and cost analytics per project, model and tool.
+Install: github.com/StaticB1/claude_ai_usage_widget
+### claudehop
+Python
+Runs several Claude Code accounts on one machine: one command moves every open terminal to another login, or gives one terminal its own account.
+Install: pip install claudehop-cli
+### codexwatch
+Python
+Shows where OpenAI Codex tokens, cost and plan limits go, read only from the logs Codex already writes and counting each response once.
+Install: pip install codexwatch-cli
+### codexhop
+Python
+Runs several ChatGPT accounts with OpenAI Codex on one machine: one command switches the saved login, or each terminal runs its own account.
+Install: pip install codexhop
+### tzohar-engine
+TypeScript
+A Next.js framework for personal and academic websites built from typed section blocks, with ORCID and BibTeX support.
+Install: github.com/psychofict/tzohar-engine
+### phila-connector
+JavaScript, Python
+Maps health records to and from FHIR R4 and sends data values to DHIS2, in matching JavaScript and Python versions with no dependencies.
+Install: github.com/ebenworks-systems/phila-connector
+### chingu-care-ai-fire-tv
+TypeScript, Python
+Turns an older parent’s TV into a care hub: a morning check-in, medicine reminders that pause the video, and family postcards.
+Install: github.com/ebenworks-systems/chingu-care-ai-fire-tv
+### imali-ai-feature-phone
+TypeScript
+Keeps a shop’s books by USSD short code or plain SMS, for owners whose phones cannot run WhatsApp.
+Install: github.com/ebenworks-systems/imali-ai-feature-phone
+### tv-care-kit
+TypeScript
+React Native TV components for older viewers: focus you can see from the sofa, a 10-foot type scale, and reminders that pause and resume playback.
+Install: github.com/ebenworks-systems/tv-care-kit
+### onhours
+JavaScript
+Turns a power-cut notice into a plan for the day, and works offline.
+Install: github.com/psychofict/onhours
+### Hackathon builds
+imali-ai-agentic-web A shop book kept by an agent network that runs in the visitor’s browser
+imali-ai-vultr-agent Month-end bank reconciliation that leaves only the lines needing a decision
+phila-bedside-monitor-qnx A QNX 8.0 bedside monitor with NEWS2 scoring and a hash-chained record
+imali-ai-hybrid Gemini Nano reads entries on the device; plain code checks each reading
+imali-ai-shop-agent A shop agent measured against live model endpoints
+imali-ai-alexa-plus Voice bookkeeping through an MCP server that writes double-entry records
+chingu-care-ai-care-coordinator Family notes where a checker refuses any sentence the records cannot back
+bidwright-ai-dark-factory Four coding agents take one job from plan to an offline container run
+imali-ai-voice-agent A voice agent that calls a customer about a balance and records the agreed payment
+imali-memory Three agents sharing one memory through YugabyteDB
+### Bulawayo to Seoul
+12 074 km 12 074 km
+From Bulawayo 20.15° S · 28.58° E
+Today Seoul 37.57° N · 126.98° E
+Home is Bulawayo, work is in Seoul. The same habit in both cities: build the thing, then make it hold up in the real world.
+### Experience
+Industry AI, a research lab and a company of my own.
+2026 – now
+Now
+### Founder and engineer
+Ebenworks · Seoul and Bulawayo
+Founded the company and designed, engineered and shipped its products end to end: model choice and evaluation, backends, web, Android and iPhone apps, and the shared sign-in, billing and mail platform under them.
+Built a tool-calling WhatsApp agent that keeps a shop’s sales, stock and books on a double-entry ledger, with deterministic checks before anything is saved. 1,000+ users (November 2026).
+Built real-time voice calls with older parents in Korean and English, and trained an emergency classifier that reads every sentence and keeps working when every model provider is down.
+Built one model API for every product, with failover across providers, privacy rules in code and a live-traffic comparison before a new model takes over.
+Developed offline-first health software with on-device encryption, a shared FHIR R4 mapping and DHIS2 reporting, from community health workers to hospitals.
+Developed document AI that lists every requirement in a tender with its page, drafts the response and traces each claim to the supplier’s own evidence.
+Sep 2025 – now
+Now
+### AI/ML Engineer
+Gractor · Seoul, Korea
+Built a nightly anomaly-detection service that ranks a utility’s whole smart-meter fleet by fault risk and sorts each case by type and urgency. The study behind it is a first-author paper accepted at IAAI-27.
+Compared recurrent autoencoders, per-meter forecasters, a time-series foundation model and gradient boosting on one protocol, and set up monthly retraining that promotes a model only after a head-to-head win.
+Built an operator dashboard with a read-only, bilingual AI assistant over live utility data, then generalised it into a framework for new domains that outside AI agents can use over MCP.
+Built a real-time incident platform with a 3D digital twin (Three.js, PostGIS) for an international motorway field trial, with MQTT intake, alerts and DATEX II feeds.
+Derived and validated an event rule for structural-tilt sensors by replaying every sensor’s full history.
+Aug 2023 – Aug 2025
+### Research Engineer
+Pattern Recognition & Machine Learning Lab, Korea University · Seoul, Korea
+Led first-author MSc research on label-efficient semantic segmentation: CW-BASS (IEEE IJCNN 2025) and FARCLUSS (Neural Networks), which learn from a few labelled images without reinforcing their own wrong guesses.
+Built configurable PyTorch pipelines for training and testing on labelled and unlabelled data, with checkpoints and accuracy checks; CW-BASS trains across several GPUs (CUDA DataParallel).
+Worked on driving-scene detection and tracking, single-image depth, image matching and object search; co-inventor on a Korean patent application for real-time object detection.
+### MSc, Artificial Intelligence
+Korea University, Seoul · 2023–2026 · GPA 3.78/4.0
+Advisor: Prof. Seong-Whan Lee (IEEE Fellow).
+Global Korea Scholarship (sole Zimbabwean awardee), BK21 Research Fellowship
+### Patent application
+Republic of Korea · application filed
+“Real-time object detection method, recording medium and device performing the same”
+### Toolkit
+ML / Research
+PyTorch, TensorFlow, CUDA, DINOv2, ViT, ResNet, DeepLabV3+, Semi-supervised learning, Semantic segmentation, Contrastive learning, Calibration, Uncertainty, Adversarial ML, OpenCV, ONNX, Weights & Biases
+LLM systems
+Hybrid RAG, Reranking, Knowledge graphs, Tool-calling agents, LangGraph, MCP, Evaluation harnesses, Adversarial testing, Guardrails, Multi-provider routing, OpenAI, Anthropic Claude, HyperCLOVA X, Hugging Face
+Engineering
+Python, C++, TypeScript, JavaScript, FastAPI, PostgreSQL, PostGIS, OpenSearch, Redis, MongoDB, Docker, Kubernetes, AWS, Linux, MQTT, Prometheus, Grafana
+### Certificates
+All 8 certificates
+IBM Applied AI Professional Certificate
+Northwestern University Modern Robotics Specialization
+Amazon Web Services Semantic Segmentation with SageMaker
+Microsoft ML Pipelines with Azure ML Studio
+Google Foundations of Project Management
+Amazon Web Services AWS S3 Basics
+Emory University Neuroscience
+MIT Game Development with Scratch
+### What are you building?
+Senior AI and research engineering roles, applied AI, and research collaborations.
+### Questions
+Short answers for recruiters and reviewers.
+### What does Ebenezer Tarubinga do?
+Ebenezer Tarubinga, also known as Ebstar, builds AI across the whole stack. He trains and evaluates models, builds the systems around them (tool-calling agents, retrieval, model gateways, guardrails, edge vision) and ships the web and mobile products that use them. He is an AI/ML engineer at Gractor in Seoul and founded Ebenworks, where he designed, engineered and built every product end to end. His research covers label-efficient semantic segmentation and anomaly detection in time series.
+### What is his current role?
+AI/ML Engineer at Gractor in Seoul, Korea, since September 2025. He built a nightly anomaly-detection service for smart-meter fleets (the study behind his IAAI-27 paper), an operator dashboard with a read-only AI assistant and the framework that brings it to new domains, and a real-time incident platform with a 3D digital twin for an international motorway field trial.
+### What is Ebenworks?
+Ebenworks is the company Ebenezer Tarubinga founded. He designed, engineered and built every product end to end, including Imali AI, Chingu Care AI, Phila Health Ecosystem, BidWright Tender AI, StatoSports, Diaspry Community OS, Izwi Music OS, Tzohar Sites and A–Z Dates.
+### What does his research cover?
+Four papers study image segmentation: labelling every region of an image while using few labelled examples. They are CW-BASS, FARCLUSS, CW-BASS v2 and PixCon. Another studies why a detector can miss lasting faults in meter readings. Three papers are peer-reviewed; CW-BASS v2 and PixCon are preprints, with PixCon under review.
+### What is his IAAI-27 paper about?
+“Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment” is accepted at IAAI-27, held with AAAI-27. It comes from a system that ranks meters nightly for inspection. A detector compares new readings with past readings; a lasting fault, such as a slow leak, can enter that history and stop looking unusual.
+### Does he review for conferences and journals?
+Yes. He is a peer reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal.
+### What is CW-BASS v2?
+A first-author preprint (arXiv:2608.12773, 2026). It decides which of a large pretrained teacher model’s guessed labels are safe to learn from, using a small held-out set to set the bar, and was tested across six DINOv2 teacher settings. With 1/8 of the Pascal VOC labels it reaches 86.19 ± 1.82 mIoU over three seeds.
+### What is PixCon?
+A first-author preprint (arXiv:2607.03068, 2026), under review. During training it learns only from pixels it can trust, and it adds nothing at prediction time. With 1/8 of the Pascal VOC labels it reaches 87.90 mIoU (3-seed mean), against 87.01 for the matched reproduction.
+### What has he released as open source?
+The code for his four segmentation papers (CW-BASS, FARCLUSS, CW-BASS v2 and PixCon); tillbench, a benchmark of 120 small-business bookkeeping tasks for AI systems; and four Python packages on PyPI: hwpkit, which reads and edits Korean HWP and HWPX documents, and claudehop, codexwatch and codexhop, tools for running Claude Code and OpenAI Codex. Also a system-tray widget for Claude Code plan limits and token costs, tzohar-engine, a Next.js framework for personal and academic websites, a FHIR and DHIS2 connector for health records, and TV and offline tools.
+### What did he study and research at Korea University?
+An MSc in Artificial Intelligence, 2023–2026, GPA 3.78/4.0, advised by Prof. Seong-Whan Lee (IEEE Fellow). He was a Research Engineer in the Pattern Recognition & Machine Learning Lab from August 2023 to August 2025, holds the Global Korea Scholarship (sole Zimbabwean awardee) and a BK21 Research Fellowship, and is a co-inventor on a Korean patent application for real-time object detection.
+### Is he open to new work?
+Yes: senior AI and research engineering roles, applied AI, and research collaborations.
+
+## Optional
+
+- [Full text of every page](https://psychofict.github.io/llms-full.txt)
+- [Summary, JSON](https://psychofict.github.io/ai/summary.json)
+- [Services, JSON](https://psychofict.github.io/ai/service.json)
+- [Frequently asked questions, JSON](https://psychofict.github.io/ai/faq.json)
+- [AI usage policy](https://psychofict.github.io/.well-known/ai.txt)

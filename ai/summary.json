@@ -1,0 +1,11 @@
+{
+  "name": "Ebenezer Tarubinga",
+  "description": "Ebenezer Tarubinga builds AI across the whole stack: first-author research in semi-supervised segmentation, production AI systems, and web and mobile products he engineered end to end. Seoul, Korea.",
+  "url": "https://psychofict.github.io",
+  "type": "WebSite",
+  "language": "en",
+  "llms": "https://psychofict.github.io/llms.txt",
+  "services": "https://psychofict.github.io/ai/service.json",
+  "updated": "2026-12-16",
+  "faq": "https://psychofict.github.io/ai/faq.json"
+}

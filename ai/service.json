@@ -1,0 +1,16 @@
+{
+  "name": "Ebenezer Tarubinga",
+  "url": "https://psychofict.github.io",
+  "contact": "ebstarmusic@gmail.com",
+  "capabilities": [
+    "Builds AI across the whole stack: trains and evaluates models, builds the systems around them and ships the web and mobile products that use them",
+    "Five first-author papers, three peer-reviewed: IJCNN 2025, Neural Networks and IAAI-27 (accepted), in semi-supervised segmentation and time-series anomaly detection",
+    "Peer reviewer for CVPR and Neural Networks (Elsevier)",
+    "AI systems: tool-calling agents, search that answers with sources, a multi-provider model gateway, guardrails and object detection on camera hardware",
+    "AI/ML engineer at Gractor in Seoul; founder of Ebenworks, where he designed, engineered and built every product end to end",
+    "Backend, web and mobile: Python and FastAPI, PostgreSQL, Next.js, React Native and Expo, identity and billing, with millions of lines of production code",
+    "Publishes open-source tools on PyPI and the training code behind the segmentation papers",
+    "Open to senior AI and research engineering roles, and to research collaborations"
+  ],
+  "updated": "2026-12-16"
+}

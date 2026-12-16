@@ -1,0 +1,48 @@
+{
+  "faqs": [
+    {
+      "question": "What does Ebenezer Tarubinga do?",
+      "answer": "Ebenezer Tarubinga, also known as Ebstar, builds AI across the whole stack. He trains and evaluates models, builds the systems around them (tool-calling agents, retrieval, model gateways, guardrails, edge vision) and ships the web and mobile products that use them. He is an AI/ML engineer at Gractor in Seoul and founded Ebenworks, where he designed, engineered and built every product end to end. His research covers label-efficient semantic segmentation and anomaly detection in time series."
+    },
+    {
+      "question": "What is his current role?",
+      "answer": "AI/ML Engineer at Gractor in Seoul, Korea, since September 2025. He built a nightly anomaly-detection service for smart-meter fleets (the study behind his IAAI-27 paper), an operator dashboard with a read-only AI assistant and the framework that brings it to new domains, and a real-time incident platform with a 3D digital twin for an international motorway field trial."
+    },
+    {
+      "question": "What is Ebenworks?",
+      "answer": "Ebenworks is the company Ebenezer Tarubinga founded. He designed, engineered and built every product end to end, including Imali AI, Chingu Care AI, Phila Health Ecosystem, BidWright Tender AI, StatoSports, Diaspry Community OS, Izwi Music OS, Tzohar Sites and A–Z Dates."
+    },
+    {
+      "question": "What does his research cover?",
+      "answer": "Four papers study image segmentation: labelling every region of an image while using few labelled examples. They are CW-BASS, FARCLUSS, CW-BASS v2 and PixCon. Another studies why a detector can miss lasting faults in meter readings. Three papers are peer-reviewed; CW-BASS v2 and PixCon are preprints, with PixCon under review."
+    },
+    {
+      "question": "What is his IAAI-27 paper about?",
+      "answer": "“Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment” is accepted at IAAI-27, held with AAAI-27. It comes from a system that ranks meters nightly for inspection. A detector compares new readings with past readings; a lasting fault, such as a slow leak, can enter that history and stop looking unusual."
+    },
+    {
+      "question": "Does he review for conferences and journals?",
+      "answer": "Yes. He is a peer reviewer for CVPR, the IEEE/CVF Conference on Computer Vision and Pattern Recognition, and for Neural Networks, Elsevier’s journal."
+    },
+    {
+      "question": "What is CW-BASS v2?",
+      "answer": "A first-author preprint (arXiv:2608.12773, 2026). It decides which of a large pretrained teacher model’s guessed labels are safe to learn from, using a small held-out set to set the bar, and was tested across six DINOv2 teacher settings. With 1/8 of the Pascal VOC labels it reaches 86.19 ± 1.82 mIoU over three seeds."
+    },
+    {
+      "question": "What is PixCon?",
+      "answer": "A first-author preprint (arXiv:2607.03068, 2026), under review. During training it learns only from pixels it can trust, and it adds nothing at prediction time. With 1/8 of the Pascal VOC labels it reaches 87.90 mIoU (3-seed mean), against 87.01 for the matched reproduction."
+    },
+    {
+      "question": "What has he released as open source?",
+      "answer": "The code for his four segmentation papers (CW-BASS, FARCLUSS, CW-BASS v2 and PixCon); tillbench, a benchmark of 120 small-business bookkeeping tasks for AI systems; and four Python packages on PyPI: hwpkit, which reads and edits Korean HWP and HWPX documents, and claudehop, codexwatch and codexhop, tools for running Claude Code and OpenAI Codex. Also a system-tray widget for Claude Code plan limits and token costs, tzohar-engine, a Next.js framework for personal and academic websites, a FHIR and DHIS2 connector for health records, and TV and offline tools."
+    },
+    {
+      "question": "What did he study and research at Korea University?",
+      "answer": "An MSc in Artificial Intelligence, 2023–2026, GPA 3.78/4.0, advised by Prof. Seong-Whan Lee (IEEE Fellow). He was a Research Engineer in the Pattern Recognition & Machine Learning Lab from August 2023 to August 2025, holds the Global Korea Scholarship (sole Zimbabwean awardee) and a BK21 Research Fellowship, and is a co-inventor on a Korean patent application for real-time object detection."
+    },
+    {
+      "question": "Is he open to new work?",
+      "answer": "Yes: senior AI and research engineering roles, applied AI, and research collaborations."
+    }
+  ]
+}
